@@ -1,19 +1,19 @@
 {
   "smzdm-youhui": {
-    "failures": 7,
+    "failures": 0,
     "cooldown_until": 1795962797.4760585,
-    "etag": "\"e08-aoDcMg5OerZTiuVm3zskF0AcahM\"",
-    "last_modified": "Sun, 22 Nov 2026 15:57:18 GMT"
+    "etag": "\"3jq~J59gpADPWgoOhvJloWFfO80avlyMRS9fO87vGKo6zXE\"",
+    "last_modified": "Sun, 29 Nov 2026 14:30:38 GMT"
   },
   "smzdm-bank": {
-    "failures": 7,
-    "cooldown_until": 1795942539.7494407,
+    "failures": 8,
+    "cooldown_until": 1796049310.0527458,
     "etag": "",
     "last_modified": ""
   },
   "smzdm-life": {
-    "failures": 7,
-    "cooldown_until": 1795942539.7494407,
+    "failures": 8,
+    "cooldown_until": 1796049310.0527458,
     "etag": "",
     "last_modified": ""
   },
