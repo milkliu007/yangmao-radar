@@ -1,7 +1,272 @@
 {
-  "updated_at": "2026-12-06 22:43 CST",
-  "count": 21,
+  "updated_at": "2026-12-07 04:32 CST",
+  "count": 32,
   "deals": [
+    {
+      "id": "deal-9a9210cf16",
+      "tier": "B",
+      "score": 49,
+      "score_reasons": [
+        "收益偏低/未明示+5",
+        "T2社区/多源印证(1源)+22",
+        "全国普适+6"
+      ],
+      "trust_tier": "T2",
+      "verified_sources": [
+        "什么值得买·精选好价"
+      ],
+      "promo_warning": false,
+      "matched_tags": [],
+      "category": "电商补贴",
+      "title": "百亿补贴：鲜朗 猫粮官方低温烘焙鲜肉全价幼猫成猫老年猫通用鸡肉天然奶糕粮 - 88元",
+      "benefit": "百亿补贴：鲜朗 猫粮官方低温烘焙鲜肉全价幼猫成猫老年猫通用鸡肉天然奶糕粮 - 88元",
+      "steps": "88元",
+      "added_date": "2026-11-29",
+      "deadline": "2026-12-06",
+      "source_name": "什么值得买·精选好价",
+      "source_url": "https://www.smzdm.com/p/186985000/",
+      "archived_date": "2026-12-07"
+    },
+    {
+      "id": "deal-0df92d0217",
+      "tier": "B",
+      "score": 43,
+      "score_reasons": [
+        "收益偏低/未明示+5",
+        "T2社区/多源印证(1源)+22"
+      ],
+      "trust_tier": "T2",
+      "verified_sources": [
+        "什么值得买·精选好价"
+      ],
+      "promo_warning": false,
+      "matched_tags": [],
+      "category": "电商补贴",
+      "title": "今日必买：京鲜生 当季新果！四川春见耙耙柑 净重8-8.5斤（低至每斤3.5元） - 29.8元（需用券）",
+      "benefit": "今日必买：京鲜生 当季新果！四川春见耙耙柑 净重8-8.5斤（低至每斤3.5元） - 29.8元（需",
+      "steps": "29.8元（需用券）",
+      "added_date": "2026-11-29",
+      "deadline": "2026-12-06",
+      "source_name": "什么值得买·精选好价",
+      "source_url": "https://www.smzdm.com/p/186892788/",
+      "archived_date": "2026-12-07"
+    },
+    {
+      "id": "deal-98601a2ad8",
+      "tier": "B",
+      "score": 43,
+      "score_reasons": [
+        "收益偏低/未明示+5",
+        "T2社区/多源印证(1源)+22"
+      ],
+      "trust_tier": "T2",
+      "verified_sources": [
+        "什么值得买·精选好价"
+      ],
+      "promo_warning": false,
+      "matched_tags": [],
+      "category": "电商补贴",
+      "title": "今日必买：京觅 当季新果！德昌奶油草莓 净重2.4斤（300g*4盒） - 49.99元（需用券）",
+      "benefit": "今日必买：京觅 当季新果！德昌奶油草莓 净重2.4斤（300g*4盒） - 49.99元（需用券）",
+      "steps": "49.99元（需用券）",
+      "added_date": "2026-11-29",
+      "deadline": "2026-12-06",
+      "source_name": "什么值得买·精选好价",
+      "source_url": "https://www.smzdm.com/p/186919486/",
+      "archived_date": "2026-12-07"
+    },
+    {
+      "id": "deal-1271d64700",
+      "tier": "B",
+      "score": 43,
+      "score_reasons": [
+        "收益偏低/未明示+5",
+        "T2社区/多源印证(1源)+22"
+      ],
+      "trust_tier": "T2",
+      "verified_sources": [
+        "什么值得买·精选好价"
+      ],
+      "promo_warning": false,
+      "matched_tags": [],
+      "category": "电商补贴",
+      "title": "湾仔码头 玉米蔬菜猪肉水饺 300g - 9.99元（需买9件，需用券）",
+      "benefit": "湾仔码头 玉米蔬菜猪肉水饺 300g - 9.99元（需买9件，需用券）",
+      "steps": "9.99元（需买9件，需用券）",
+      "added_date": "2026-11-29",
+      "deadline": "2026-12-06",
+      "source_name": "什么值得买·精选好价",
+      "source_url": "https://www.smzdm.com/p/186996238/",
+      "archived_date": "2026-12-07"
+    },
+    {
+      "id": "deal-e936dbbaa8",
+      "tier": "B",
+      "score": 43,
+      "score_reasons": [
+        "收益偏低/未明示+5",
+        "T2社区/多源印证(1源)+22"
+      ],
+      "trust_tier": "T2",
+      "verified_sources": [
+        "什么值得买·精选好价"
+      ],
+      "promo_warning": false,
+      "matched_tags": [],
+      "category": "电商补贴",
+      "title": "三枪 100%纯棉 10A抗菌中筒袜 5双 - 29.9元",
+      "benefit": "三枪 100%纯棉 10A抗菌中筒袜 5双 - 29.9元",
+      "steps": "29.9元",
+      "added_date": "2026-11-29",
+      "deadline": "2026-12-06",
+      "source_name": "什么值得买·精选好价",
+      "source_url": "https://www.smzdm.com/p/186995871/",
+      "archived_date": "2026-12-07"
+    },
+    {
+      "id": "deal-6baf531ba2",
+      "tier": "B",
+      "score": 43,
+      "score_reasons": [
+        "收益偏低/未明示+5",
+        "T2社区/多源印证(1源)+22"
+      ],
+      "trust_tier": "T2",
+      "verified_sources": [
+        "什么值得买·精选好价"
+      ],
+      "promo_warning": false,
+      "matched_tags": [],
+      "category": "电商补贴",
+      "title": "88VIP：EWEN 全脂纯牛奶 1L*12盒装 - 59.86元（需用券）",
+      "benefit": "88VIP：EWEN 全脂纯牛奶 1L*12盒装 - 59.86元（需用券）",
+      "steps": "59.86元（需用券）",
+      "added_date": "2026-11-29",
+      "deadline": "2026-12-06",
+      "source_name": "什么值得买·精选好价",
+      "source_url": "https://www.smzdm.com/p/186996228/",
+      "archived_date": "2026-12-07"
+    },
+    {
+      "id": "deal-f61e3a23a9",
+      "tier": "B",
+      "score": 43,
+      "score_reasons": [
+        "收益偏低/未明示+5",
+        "T2社区/多源印证(1源)+22"
+      ],
+      "trust_tier": "T2",
+      "verified_sources": [
+        "什么值得买·精选好价"
+      ],
+      "promo_warning": false,
+      "matched_tags": [],
+      "category": "电商补贴",
+      "title": "今日必买：涝河桥 供港宁夏滩羊 原切小腿切块3斤（不含拐筋） - 79.99元（需用券）",
+      "benefit": "今日必买：涝河桥 供港宁夏滩羊 原切小腿切块3斤（不含拐筋） - 79.99元（需用券）",
+      "steps": "79.99元（需用券）",
+      "added_date": "2026-11-29",
+      "deadline": "2026-12-06",
+      "source_name": "什么值得买·精选好价",
+      "source_url": "https://www.smzdm.com/p/186680506/",
+      "archived_date": "2026-12-07"
+    },
+    {
+      "id": "deal-6704f745f5",
+      "tier": "B",
+      "score": 43,
+      "score_reasons": [
+        "收益偏低/未明示+5",
+        "T2社区/多源印证(1源)+22"
+      ],
+      "trust_tier": "T2",
+      "verified_sources": [
+        "什么值得买·精选好价"
+      ],
+      "promo_warning": false,
+      "matched_tags": [],
+      "category": "电商补贴",
+      "title": "雪中飞 轻暖6.0 610+高蓬85%真鸭绒轻量排骨羽绒服 男女同款 - 79元（需用券）",
+      "benefit": "雪中飞 轻暖6.0 610+高蓬85%真鸭绒轻量排骨羽绒服 男女同款 - 79元（需用券）",
+      "steps": "79元（需用券）",
+      "added_date": "2026-11-29",
+      "deadline": "2026-12-06",
+      "source_name": "什么值得买·精选好价",
+      "source_url": "https://www.smzdm.com/p/186996319/",
+      "archived_date": "2026-12-07"
+    },
+    {
+      "id": "deal-3b2e1fc3dc",
+      "tier": "B",
+      "score": 43,
+      "score_reasons": [
+        "收益偏低/未明示+5",
+        "T2社区/多源印证(1源)+22"
+      ],
+      "trust_tier": "T2",
+      "verified_sources": [
+        "什么值得买·精选好价"
+      ],
+      "promo_warning": false,
+      "matched_tags": [],
+      "category": "电商补贴",
+      "title": "皓齿健 宽头柔绵绵丝牙刷 6支 - 4.66元（需买3件，需用券）",
+      "benefit": "皓齿健 宽头柔绵绵丝牙刷 6支 - 4.66元（需买3件，需用券）",
+      "steps": "4.66元（需买3件，需用券）",
+      "added_date": "2026-11-29",
+      "deadline": "2026-12-06",
+      "source_name": "什么值得买·精选好价",
+      "source_url": "https://www.smzdm.com/p/186995598/",
+      "archived_date": "2026-12-07"
+    },
+    {
+      "id": "deal-63ed18c92d",
+      "tier": "B",
+      "score": 43,
+      "score_reasons": [
+        "收益偏低/未明示+5",
+        "T2社区/多源印证(1源)+22"
+      ],
+      "trust_tier": "T2",
+      "verified_sources": [
+        "什么值得买·精选好价"
+      ],
+      "promo_warning": false,
+      "matched_tags": [],
+      "category": "电商补贴",
+      "title": "力度升级、再降10元：京觅 特大号云南花香蓝莓（单果22mm+）100g*12盒 - 99.9元",
+      "benefit": "力度升级、再降10元：京觅 特大号云南花香蓝莓（单果22mm+）100g*12盒 - 99.9元",
+      "steps": "99.9元",
+      "added_date": "2026-11-29",
+      "deadline": "2026-12-06",
+      "source_name": "什么值得买·精选好价",
+      "source_url": "https://www.smzdm.com/p/186683503/",
+      "archived_date": "2026-12-07"
+    },
+    {
+      "id": "deal-5fc40724b1",
+      "tier": "B",
+      "score": 43,
+      "score_reasons": [
+        "收益偏低/未明示+5",
+        "T2社区/多源印证(1源)+22"
+      ],
+      "trust_tier": "T2",
+      "verified_sources": [
+        "什么值得买·精选好价"
+      ],
+      "promo_warning": false,
+      "matched_tags": [],
+      "category": "电商补贴",
+      "title": "福東海 福东海化橘红胖大海罗汉果清肺润喉茶 - 14.9元（需买2件，需用券）",
+      "benefit": "福東海 福东海化橘红胖大海罗汉果清肺润喉茶 - 14.9元（需买2件，需用券）",
+      "steps": "14.9元（需买2件，需用券）",
+      "added_date": "2026-11-29",
+      "deadline": "2026-12-06",
+      "source_name": "什么值得买·精选好价",
+      "source_url": "https://www.smzdm.com/p/186996206/",
+      "archived_date": "2026-12-07"
+    },
     {
       "id": "deal-e89464ce5d",
       "tier": "A",
