@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-07 17:52 CST",
-  "count": 4,
+  "updated_at": "2026-12-08 01:35 CST",
+  "count": 15,
   "deals": [
     {
       "id": "deal-fe99dbbf6a",
@@ -71,6 +71,259 @@
       "deadline": "2026-12-31",
       "source_name": "美团城市攻略宝",
       "source_url": "https://source.meituan.com/meituan-member/surprise-pick-1"
+    },
+    {
+      "id": "deal-66b0b507b3",
+      "tier": "B",
+      "score": 43,
+      "score_reasons": [
+        "收益偏低/未明示+5",
+        "T2社区/多源印证(1源)+22"
+      ],
+      "trust_tier": "T2",
+      "verified_sources": [
+        "什么值得买·精选好价"
+      ],
+      "promo_warning": false,
+      "matched_tags": [],
+      "category": "电商补贴",
+      "title": "超大猫抓板磨爪圆形椭圆形瓦楞纸抓盆大号耐抓磨玩睡一体 一夜暴富椭圆63cm 送猫咪必备猫薄荷 - 2.99元（需用券）",
+      "benefit": "超大猫抓板磨爪圆形椭圆形瓦楞纸抓盆大号耐抓磨玩睡一体 一夜暴富椭圆63cm 送猫咪必备猫薄荷 - 2",
+      "steps": "2.99元（需用券）",
+      "added_date": "2026-12-08",
+      "deadline": "2026-12-15",
+      "source_name": "什么值得买·精选好价",
+      "source_url": "https://www.smzdm.com/p/187456157/"
+    },
+    {
+      "id": "deal-70fdaff868",
+      "tier": "B",
+      "score": 43,
+      "score_reasons": [
+        "收益偏低/未明示+5",
+        "T2社区/多源印证(1源)+22"
+      ],
+      "trust_tier": "T2",
+      "verified_sources": [
+        "什么值得买·精选好价"
+      ],
+      "promo_warning": false,
+      "matched_tags": [],
+      "category": "电商补贴",
+      "title": "ACA 厨师机5L家用全自动和面揉面一体机打蛋绞肉压面条搅拌料理机 AM-CG108-1 - 290.78元（需用券）",
+      "benefit": "ACA 厨师机5L家用全自动和面揉面一体机打蛋绞肉压面条搅拌料理机 AM-CG108-1 - 290",
+      "steps": "290.78元（需用券）",
+      "added_date": "2026-12-08",
+      "deadline": "2026-12-15",
+      "source_name": "什么值得买·精选好价",
+      "source_url": "https://www.smzdm.com/p/187456054/"
+    },
+    {
+      "id": "deal-6b8200d717",
+      "tier": "B",
+      "score": 43,
+      "score_reasons": [
+        "收益偏低/未明示+5",
+        "T2社区/多源印证(1源)+22"
+      ],
+      "trust_tier": "T2",
+      "verified_sources": [
+        "什么值得买·精选好价"
+      ],
+      "promo_warning": false,
+      "matched_tags": [],
+      "category": "电商补贴",
+      "title": "vivo WATCH 6 蓝牙版 智能手表 45mm 旷野 氟橡胶表带 - 781.15元（需用券）",
+      "benefit": "vivo WATCH 6 蓝牙版 智能手表 45mm 旷野 氟橡胶表带 - 781.15元（需用券）",
+      "steps": "781.15元（需用券）",
+      "added_date": "2026-12-08",
+      "deadline": "2026-12-15",
+      "source_name": "什么值得买·精选好价",
+      "source_url": "https://www.smzdm.com/p/187455920/"
+    },
+    {
+      "id": "deal-3d0ebc4e99",
+      "tier": "B",
+      "score": 43,
+      "score_reasons": [
+        "收益偏低/未明示+5",
+        "T2社区/多源印证(1源)+22"
+      ],
+      "trust_tier": "T2",
+      "verified_sources": [
+        "什么值得买·精选好价"
+      ],
+      "promo_warning": false,
+      "matched_tags": [],
+      "category": "电商补贴",
+      "title": "水星家纺 100%绵羊毛 羊毛被 - 288.45元（需用券）",
+      "benefit": "水星家纺 100%绵羊毛 羊毛被 - 288.45元（需用券）",
+      "steps": "288.45元（需用券）",
+      "added_date": "2026-12-08",
+      "deadline": "2026-12-15",
+      "source_name": "什么值得买·精选好价",
+      "source_url": "https://www.smzdm.com/p/187455909/"
+    },
+    {
+      "id": "deal-6675818082",
+      "tier": "B",
+      "score": 43,
+      "score_reasons": [
+        "收益偏低/未明示+5",
+        "T2社区/多源印证(1源)+22"
+      ],
+      "trust_tier": "T2",
+      "verified_sources": [
+        "什么值得买·精选好价"
+      ],
+      "promo_warning": false,
+      "matched_tags": [],
+      "category": "电商补贴",
+      "title": "小米 智能存储 NAS 4TB 2块硬盘标配 网络存储设备 - 2196元（需用券）",
+      "benefit": "小米 智能存储 NAS 4TB 2块硬盘标配 网络存储设备 - 2196元（需用券）",
+      "steps": "2196元（需用券）",
+      "added_date": "2026-12-08",
+      "deadline": "2026-12-15",
+      "source_name": "什么值得买·精选好价",
+      "source_url": "https://www.smzdm.com/p/187455922/"
+    },
+    {
+      "id": "deal-ca2c746bcb",
+      "tier": "B",
+      "score": 43,
+      "score_reasons": [
+        "收益偏低/未明示+5",
+        "T2社区/多源印证(1源)+22"
+      ],
+      "trust_tier": "T2",
+      "verified_sources": [
+        "什么值得买·精选好价"
+      ],
+      "promo_warning": false,
+      "matched_tags": [],
+      "category": "电商补贴",
+      "title": "来酷 笔记本电脑来酷Pro16超能本 酷睿Ultra X9 378H 32G 1T 2.5K 120Hz 16英寸 - 7577.89元（需用券）",
+      "benefit": "来酷 笔记本电脑来酷Pro16超能本 酷睿Ultra X9 378H 32G 1T 2.5K 120",
+      "steps": "7577.89元（需用券）",
+      "added_date": "2026-12-08",
+      "deadline": "2026-12-15",
+      "source_name": "什么值得买·精选好价",
+      "source_url": "https://www.smzdm.com/p/187455902/"
+    },
+    {
+      "id": "deal-029c788e5b",
+      "tier": "B",
+      "score": 43,
+      "score_reasons": [
+        "收益偏低/未明示+5",
+        "T2社区/多源印证(1源)+22"
+      ],
+      "trust_tier": "T2",
+      "verified_sources": [
+        "什么值得买·精选好价"
+      ],
+      "promo_warning": false,
+      "matched_tags": [],
+      "category": "电商补贴",
+      "title": "PLUS会员：特美刻 纯钛保温杯 260ml - 56元（需用券）",
+      "benefit": "PLUS会员：特美刻 纯钛保温杯 260ml - 56元（需用券）",
+      "steps": "56元（需用券）",
+      "added_date": "2026-12-08",
+      "deadline": "2026-12-15",
+      "source_name": "什么值得买·精选好价",
+      "source_url": "https://www.smzdm.com/p/187455877/"
+    },
+    {
+      "id": "deal-75f5af42c2",
+      "tier": "B",
+      "score": 43,
+      "score_reasons": [
+        "收益偏低/未明示+5",
+        "T2社区/多源印证(1源)+22"
+      ],
+      "trust_tier": "T2",
+      "verified_sources": [
+        "什么值得买·精选好价"
+      ],
+      "promo_warning": false,
+      "matched_tags": [],
+      "category": "电商补贴",
+      "title": "松下 人鱼姬吹风机负离子护发速干不伤发NA98QV - 285.19元（需用券）",
+      "benefit": "松下 人鱼姬吹风机负离子护发速干不伤发NA98QV - 285.19元（需用券）",
+      "steps": "285.19元（需用券）",
+      "added_date": "2026-12-08",
+      "deadline": "2026-12-15",
+      "source_name": "什么值得买·精选好价",
+      "source_url": "https://www.smzdm.com/p/187455872/"
+    },
+    {
+      "id": "deal-d37bfcbfbf",
+      "tier": "B",
+      "score": 43,
+      "score_reasons": [
+        "收益偏低/未明示+5",
+        "T2社区/多源印证(1源)+22"
+      ],
+      "trust_tier": "T2",
+      "verified_sources": [
+        "什么值得买·精选好价"
+      ],
+      "promo_warning": false,
+      "matched_tags": [],
+      "category": "电商补贴",
+      "title": "索康尼 RIDE驭途17跑步鞋男女舒适缓震训练运动鞋 - 349元",
+      "benefit": "索康尼 RIDE驭途17跑步鞋男女舒适缓震训练运动鞋 - 349元",
+      "steps": "349元",
+      "added_date": "2026-12-08",
+      "deadline": "2026-12-15",
+      "source_name": "什么值得买·精选好价",
+      "source_url": "https://www.smzdm.com/p/187455847/"
+    },
+    {
+      "id": "deal-918c9c036b",
+      "tier": "B",
+      "score": 43,
+      "score_reasons": [
+        "收益偏低/未明示+5",
+        "T2社区/多源印证(1源)+22"
+      ],
+      "trust_tier": "T2",
+      "verified_sources": [
+        "什么值得买·精选好价"
+      ],
+      "promo_warning": false,
+      "matched_tags": [],
+      "category": "电商补贴",
+      "title": "君乐宝 悦鲜活 鲜牛奶 A2β-酪蛋白 巴氏杀菌乳高钙 低温牛奶 450ml*3瓶 - 18.7元（需买3件，需用券）",
+      "benefit": "君乐宝 悦鲜活 鲜牛奶 A2β-酪蛋白 巴氏杀菌乳高钙 低温牛奶 450ml*3瓶 - 18.7元（",
+      "steps": "18.7元（需买3件，需用券）",
+      "added_date": "2026-12-08",
+      "deadline": "2026-12-15",
+      "source_name": "什么值得买·精选好价",
+      "source_url": "https://www.smzdm.com/p/187455813/"
+    },
+    {
+      "id": "deal-e40fd717d8",
+      "tier": "B",
+      "score": 43,
+      "score_reasons": [
+        "收益偏低/未明示+5",
+        "T2社区/多源印证(1源)+22"
+      ],
+      "trust_tier": "T2",
+      "verified_sources": [
+        "什么值得买·精选好价"
+      ],
+      "promo_warning": false,
+      "matched_tags": [],
+      "category": "电商补贴",
+      "title": "UWANT WD2507RX40 9.8cm极薄机身 云朵3.0Pro 无线洗地机 - 1485.07元（需用券）",
+      "benefit": "UWANT WD2507RX40 9.8cm极薄机身 云朵3.0Pro 无线洗地机 - 1485.0",
+      "steps": "1485.07元（需用券）",
+      "added_date": "2026-12-08",
+      "deadline": "2026-12-15",
+      "source_name": "什么值得买·精选好价",
+      "source_url": "https://www.smzdm.com/p/187455784/"
     },
     {
       "id": "deal-295e21c305",
