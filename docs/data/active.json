@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-08 10:00 CST",
-  "count": 15,
+  "updated_at": "2026-12-09 01:12 CST",
+  "count": 25,
   "deals": [
     {
       "id": "deal-fe99dbbf6a",
@@ -324,6 +324,236 @@
       "deadline": "2026-12-15",
       "source_name": "什么值得买·精选好价",
       "source_url": "https://www.smzdm.com/p/187455784/"
+    },
+    {
+      "id": "deal-c94da6b21e",
+      "tier": "B",
+      "score": 43,
+      "score_reasons": [
+        "收益偏低/未明示+5",
+        "T2社区/多源印证(1源)+22"
+      ],
+      "trust_tier": "T2",
+      "verified_sources": [
+        "什么值得买·精选好价"
+      ],
+      "promo_warning": false,
+      "matched_tags": [],
+      "category": "电商补贴",
+      "title": "国家补贴、PLUS会员：苹果 Mac mini 台式机 （Apple M6、集成显卡、32GB、512GB SSD、A3534、2.5Gb以太网端口） - 9941.51元",
+      "benefit": "国家补贴、PLUS会员：苹果 Mac mini 台式机 （Apple M6、集成显卡、32GB、51",
+      "steps": "9941.51元",
+      "added_date": "2026-12-09",
+      "deadline": "2026-12-16",
+      "source_name": "什么值得买·精选好价",
+      "source_url": "https://www.smzdm.com/p/187522358/"
+    },
+    {
+      "id": "deal-57947512c2",
+      "tier": "B",
+      "score": 43,
+      "score_reasons": [
+        "收益偏低/未明示+5",
+        "T2社区/多源印证(1源)+22"
+      ],
+      "trust_tier": "T2",
+      "verified_sources": [
+        "什么值得买·精选好价"
+      ],
+      "promo_warning": false,
+      "matched_tags": [],
+      "category": "电商补贴",
+      "title": "小米 MI）小米 17 Pro 妙享背屏 徕卡光影大师 第五代 骁龙 8 至尊版 黑色 16GB+512GB 5G手机 - 4724.05元",
+      "benefit": "小米 MI）小米 17 Pro 妙享背屏 徕卡光影大师 第五代 骁龙 8 至尊版 黑色 16GB+5",
+      "steps": "4724.05元",
+      "added_date": "2026-12-09",
+      "deadline": "2026-12-16",
+      "source_name": "什么值得买·精选好价",
+      "source_url": "https://www.smzdm.com/p/187522329/"
+    },
+    {
+      "id": "deal-d3407f0c81",
+      "tier": "B",
+      "score": 43,
+      "score_reasons": [
+        "收益偏低/未明示+5",
+        "T2社区/多源印证(1源)+22"
+      ],
+      "trust_tier": "T2",
+      "verified_sources": [
+        "什么值得买·精选好价"
+      ],
+      "promo_warning": false,
+      "matched_tags": [],
+      "category": "电商补贴",
+      "title": "百草味 金丝蜜枣408g - 2.91元（需用券）",
+      "benefit": "百草味 金丝蜜枣408g - 2.91元（需用券）",
+      "steps": "2.91元（需用券）",
+      "added_date": "2026-12-09",
+      "deadline": "2026-12-16",
+      "source_name": "什么值得买·精选好价",
+      "source_url": "https://www.smzdm.com/p/187522208/"
+    },
+    {
+      "id": "deal-0a409bea0f",
+      "tier": "B",
+      "score": 43,
+      "score_reasons": [
+        "收益偏低/未明示+5",
+        "T2社区/多源印证(1源)+22"
+      ],
+      "trust_tier": "T2",
+      "verified_sources": [
+        "什么值得买·精选好价"
+      ],
+      "promo_warning": false,
+      "matched_tags": [],
+      "category": "电商补贴",
+      "title": "迪士尼 儿童加绒保暖棉服外套 - 59元",
+      "benefit": "迪士尼 儿童加绒保暖棉服外套 - 59元",
+      "steps": "59元",
+      "added_date": "2026-12-09",
+      "deadline": "2026-12-16",
+      "source_name": "什么值得买·精选好价",
+      "source_url": "https://www.smzdm.com/p/187522137/"
+    },
+    {
+      "id": "deal-8516e826a1",
+      "tier": "B",
+      "score": 43,
+      "score_reasons": [
+        "收益偏低/未明示+5",
+        "T2社区/多源印证(1源)+22"
+      ],
+      "trust_tier": "T2",
+      "verified_sources": [
+        "什么值得买·精选好价"
+      ],
+      "promo_warning": false,
+      "matched_tags": [],
+      "category": "电商补贴",
+      "title": "迪士尼 儿童加绒加厚灯芯绒保暖长裤 - 13.3元",
+      "benefit": "迪士尼 儿童加绒加厚灯芯绒保暖长裤 - 13.3元",
+      "steps": "13.3元",
+      "added_date": "2026-12-09",
+      "deadline": "2026-12-16",
+      "source_name": "什么值得买·精选好价",
+      "source_url": "https://www.smzdm.com/p/187522125/"
+    },
+    {
+      "id": "deal-72a8ec97d5",
+      "tier": "B",
+      "score": 43,
+      "score_reasons": [
+        "收益偏低/未明示+5",
+        "T2社区/多源印证(1源)+22"
+      ],
+      "trust_tier": "T2",
+      "verified_sources": [
+        "什么值得买·精选好价"
+      ],
+      "promo_warning": false,
+      "matched_tags": [],
+      "category": "电商补贴",
+      "title": "迷你巴拉 儿童加绒保暖灯芯绒长裤 - 45.35元（需用券）",
+      "benefit": "迷你巴拉 儿童加绒保暖灯芯绒长裤 - 45.35元（需用券）",
+      "steps": "45.35元（需用券）",
+      "added_date": "2026-12-09",
+      "deadline": "2026-12-16",
+      "source_name": "什么值得买·精选好价",
+      "source_url": "https://www.smzdm.com/p/187522098/"
+    },
+    {
+      "id": "deal-500e473ce0",
+      "tier": "B",
+      "score": 43,
+      "score_reasons": [
+        "收益偏低/未明示+5",
+        "T2社区/多源印证(1源)+22"
+      ],
+      "trust_tier": "T2",
+      "verified_sources": [
+        "什么值得买·精选好价"
+      ],
+      "promo_warning": false,
+      "matched_tags": [],
+      "category": "电商补贴",
+      "title": "迷你巴拉 儿童白鸭绒保暖羽绒裤 - 67.19元",
+      "benefit": "迷你巴拉 儿童白鸭绒保暖羽绒裤 - 67.19元",
+      "steps": "67.19元",
+      "added_date": "2026-12-09",
+      "deadline": "2026-12-16",
+      "source_name": "什么值得买·精选好价",
+      "source_url": "https://www.smzdm.com/p/187522087/"
+    },
+    {
+      "id": "deal-8a33896f68",
+      "tier": "B",
+      "score": 43,
+      "score_reasons": [
+        "收益偏低/未明示+5",
+        "T2社区/多源印证(1源)+22"
+      ],
+      "trust_tier": "T2",
+      "verified_sources": [
+        "什么值得买·精选好价"
+      ],
+      "promo_warning": false,
+      "matched_tags": [],
+      "category": "电商补贴",
+      "title": "迷你巴拉 儿童排骨羽绒服 - 109元（需用券）",
+      "benefit": "迷你巴拉 儿童排骨羽绒服 - 109元（需用券）",
+      "steps": "109元（需用券）",
+      "added_date": "2026-12-09",
+      "deadline": "2026-12-16",
+      "source_name": "什么值得买·精选好价",
+      "source_url": "https://www.smzdm.com/p/187522090/"
+    },
+    {
+      "id": "deal-9057115cd2",
+      "tier": "B",
+      "score": 43,
+      "score_reasons": [
+        "收益偏低/未明示+5",
+        "T2社区/多源印证(1源)+22"
+      ],
+      "trust_tier": "T2",
+      "verified_sources": [
+        "什么值得买·精选好价"
+      ],
+      "promo_warning": false,
+      "matched_tags": [],
+      "category": "电商补贴",
+      "title": "统一 冰红茶 1L×8瓶柠檬味 - 20元",
+      "benefit": "统一 冰红茶 1L×8瓶柠檬味 - 20元",
+      "steps": "20元",
+      "added_date": "2026-12-09",
+      "deadline": "2026-12-16",
+      "source_name": "什么值得买·精选好价",
+      "source_url": "https://www.smzdm.com/p/187522016/"
+    },
+    {
+      "id": "deal-72be5d9bbe",
+      "tier": "B",
+      "score": 43,
+      "score_reasons": [
+        "收益偏低/未明示+5",
+        "T2社区/多源印证(1源)+22"
+      ],
+      "trust_tier": "T2",
+      "verified_sources": [
+        "什么值得买·精选好价"
+      ],
+      "promo_warning": false,
+      "matched_tags": [],
+      "category": "电商补贴",
+      "title": "海澜之家 羽绒服男26新款山不在高石墨烯外套男冬季 - 248元（需用券）",
+      "benefit": "海澜之家 羽绒服男26新款山不在高石墨烯外套男冬季 - 248元（需用券）",
+      "steps": "248元（需用券）",
+      "added_date": "2026-12-09",
+      "deadline": "2026-12-16",
+      "source_name": "什么值得买·精选好价",
+      "source_url": "https://www.smzdm.com/p/187521970/"
     },
     {
       "id": "deal-295e21c305",

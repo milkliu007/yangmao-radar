@@ -1,9 +1,9 @@
 {
   "smzdm-youhui": {
-    "failures": 1,
+    "failures": 0,
     "cooldown_until": 1796654603.0391595,
-    "etag": "\"3kt~7vrqD5YULCUFUEOQkrhJB0EZZnG27prTdv058PURXyE\"",
-    "last_modified": "Mon, 07 Dec 2026 17:30:20 GMT"
+    "etag": "\"37j~9BGte6OcE0R24U7Pt__6iubQJQ_p6bhhF47tUTh6o4g\"",
+    "last_modified": "Tue, 08 Dec 2026 17:10:46 GMT"
   },
   "smzdm-bank": {
     "failures": 15,
