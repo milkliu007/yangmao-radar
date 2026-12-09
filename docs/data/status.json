@@ -1,11 +1,11 @@
 {
-  "updated_at": "2026-12-09 20:48 CST",
+  "updated_at": "2026-12-10 03:28 CST",
   "sources": [
     {
       "id": "smzdm-youhui",
       "name": "什么值得买·精选好价",
       "status": "error",
-      "message": "抓取失败(2/3): The read operation timed out",
+      "message": "抓取失败(3/3): HTTP Error 503: Service Unavailable",
       "count": 0
     },
     {
