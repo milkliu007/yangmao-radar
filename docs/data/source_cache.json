@@ -6,14 +6,14 @@
     "last_modified": "Tue, 08 Dec 2026 17:10:46 GMT"
   },
   "smzdm-bank": {
-    "failures": 16,
-    "cooldown_until": 1796859291.0374095,
+    "failures": 17,
+    "cooldown_until": 1797002704.1093647,
     "etag": "",
     "last_modified": ""
   },
   "smzdm-life": {
-    "failures": 16,
-    "cooldown_until": 1796859291.0374095,
+    "failures": 17,
+    "cooldown_until": 1797002704.1093647,
     "etag": "",
     "last_modified": ""
   },
