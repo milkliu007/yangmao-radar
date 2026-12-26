@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-26 15:18 CST",
-  "count": 4,
+  "updated_at": "2026-12-26 19:58 CST",
+  "count": 16,
   "deals": [
     {
       "id": "deal-fe99dbbf6a",
@@ -71,6 +71,282 @@
       "deadline": "2026-12-31",
       "source_name": "美团城市攻略宝",
       "source_url": "https://source.meituan.com/meituan-member/surprise-pick-1"
+    },
+    {
+      "id": "deal-53599d122f",
+      "tier": "B",
+      "score": 43,
+      "score_reasons": [
+        "收益偏低/未明示+5",
+        "T2社区/多源印证(1源)+22"
+      ],
+      "trust_tier": "T2",
+      "verified_sources": [
+        "什么值得买·精选好价"
+      ],
+      "promo_warning": false,
+      "matched_tags": [],
+      "category": "电商补贴",
+      "title": "1号会员店 黄桃汁 960mL×2 - 7.9元",
+      "benefit": "1号会员店 黄桃汁 960mL×2 - 7.9元",
+      "steps": "7.9元",
+      "added_date": "2026-12-26",
+      "deadline": "2027-01-02",
+      "source_name": "什么值得买·精选好价",
+      "source_url": "https://www.smzdm.com/p/188476466/"
+    },
+    {
+      "id": "deal-0d8245a485",
+      "tier": "B",
+      "score": 43,
+      "score_reasons": [
+        "收益偏低/未明示+5",
+        "T2社区/多源印证(1源)+22"
+      ],
+      "trust_tier": "T2",
+      "verified_sources": [
+        "什么值得买·精选好价"
+      ],
+      "promo_warning": false,
+      "matched_tags": [],
+      "category": "电商补贴",
+      "title": "健力宝 低糖冻梨味汽水 330mL×24罐 - 18.9元",
+      "benefit": "健力宝 低糖冻梨味汽水 330mL×24罐 - 18.9元",
+      "steps": "18.9元",
+      "added_date": "2026-12-26",
+      "deadline": "2027-01-02",
+      "source_name": "什么值得买·精选好价",
+      "source_url": "https://www.smzdm.com/p/188476526/"
+    },
+    {
+      "id": "deal-2d87510d55",
+      "tier": "B",
+      "score": 43,
+      "score_reasons": [
+        "收益偏低/未明示+5",
+        "T2社区/多源印证(1源)+22"
+      ],
+      "trust_tier": "T2",
+      "verified_sources": [
+        "什么值得买·精选好价"
+      ],
+      "promo_warning": false,
+      "matched_tags": [],
+      "category": "电商补贴",
+      "title": "蕉内 热皮302++男士保暖透气摇粒绒立领机能外套 黑色 - 149.5元（需用券）",
+      "benefit": "蕉内 热皮302++男士保暖透气摇粒绒立领机能外套 黑色 - 149.5元（需用券）",
+      "steps": "149.5元（需用券）",
+      "added_date": "2026-12-26",
+      "deadline": "2027-01-02",
+      "source_name": "什么值得买·精选好价",
+      "source_url": "https://www.smzdm.com/p/188476422/"
+    },
+    {
+      "id": "deal-c01d818a3a",
+      "tier": "B",
+      "score": 43,
+      "score_reasons": [
+        "收益偏低/未明示+5",
+        "T2社区/多源印证(1源)+22"
+      ],
+      "trust_tier": "T2",
+      "verified_sources": [
+        "什么值得买·精选好价"
+      ],
+      "promo_warning": false,
+      "matched_tags": [],
+      "category": "电商补贴",
+      "title": "京东指数 每日抽奖可赢随机优惠券等 实测0.11元 - 实测0.11元红包",
+      "benefit": "京东指数 每日抽奖可赢随机优惠券等 实测0.11元 - 实测0.11元红包",
+      "steps": "实测0.11元红包",
+      "added_date": "2026-12-26",
+      "deadline": "2027-01-02",
+      "source_name": "什么值得买·精选好价",
+      "source_url": "https://www.smzdm.com/p/188472687/"
+    },
+    {
+      "id": "deal-b59eea5728",
+      "tier": "B",
+      "score": 43,
+      "score_reasons": [
+        "收益偏低/未明示+5",
+        "T2社区/多源印证(1源)+22"
+      ],
+      "trust_tier": "T2",
+      "verified_sources": [
+        "什么值得买·精选好价"
+      ],
+      "promo_warning": false,
+      "matched_tags": [],
+      "category": "电商补贴",
+      "title": "蕉内 氮气5系 7A抗菌运动棉长筒袜子 2双 - 34.5元",
+      "benefit": "蕉内 氮气5系 7A抗菌运动棉长筒袜子 2双 - 34.5元",
+      "steps": "34.5元",
+      "added_date": "2026-12-26",
+      "deadline": "2027-01-02",
+      "source_name": "什么值得买·精选好价",
+      "source_url": "https://www.smzdm.com/p/188476204/"
+    },
+    {
+      "id": "deal-0b566bea74",
+      "tier": "B",
+      "score": 43,
+      "score_reasons": [
+        "收益偏低/未明示+5",
+        "T2社区/多源印证(1源)+22"
+      ],
+      "trust_tier": "T2",
+      "verified_sources": [
+        "什么值得买·精选好价"
+      ],
+      "promo_warning": false,
+      "matched_tags": [],
+      "category": "电商补贴",
+      "title": "蕉内 氮气520D轻运动男女士新疆棉袜子 - 34.5元",
+      "benefit": "蕉内 氮气520D轻运动男女士新疆棉袜子 - 34.5元",
+      "steps": "34.5元",
+      "added_date": "2026-12-26",
+      "deadline": "2027-01-02",
+      "source_name": "什么值得买·精选好价",
+      "source_url": "https://www.smzdm.com/p/188476193/"
+    },
+    {
+      "id": "deal-0842572051",
+      "tier": "B",
+      "score": 43,
+      "score_reasons": [
+        "收益偏低/未明示+5",
+        "T2社区/多源印证(1源)+22"
+      ],
+      "trust_tier": "T2",
+      "verified_sources": [
+        "什么值得买·精选好价"
+      ],
+      "promo_warning": false,
+      "matched_tags": [],
+      "category": "电商补贴",
+      "title": "国家补贴、PLUS会员：OPPO Find X9 Ultra 16GB+512GB 大地苔原 - 6605.41元",
+      "benefit": "国家补贴、PLUS会员：OPPO Find X9 Ultra 16GB+512GB 大地苔原 - 6",
+      "steps": "6605.41元",
+      "added_date": "2026-12-26",
+      "deadline": "2027-01-02",
+      "source_name": "什么值得买·精选好价",
+      "source_url": "https://www.smzdm.com/p/188476411/"
+    },
+    {
+      "id": "deal-8ee009f464",
+      "tier": "B",
+      "score": 43,
+      "score_reasons": [
+        "收益偏低/未明示+5",
+        "T2社区/多源印证(1源)+22"
+      ],
+      "trust_tier": "T2",
+      "verified_sources": [
+        "什么值得买·精选好价"
+      ],
+      "promo_warning": false,
+      "matched_tags": [],
+      "category": "电商补贴",
+      "title": "蕉内 凉皮3系 10A抗菌防臭短中筒袜 4双 - 29.5元",
+      "benefit": "蕉内 凉皮3系 10A抗菌防臭短中筒袜 4双 - 29.5元",
+      "steps": "29.5元",
+      "added_date": "2026-12-26",
+      "deadline": "2027-01-02",
+      "source_name": "什么值得买·精选好价",
+      "source_url": "https://www.smzdm.com/p/188476246/"
+    },
+    {
+      "id": "deal-99986d8804",
+      "tier": "B",
+      "score": 43,
+      "score_reasons": [
+        "收益偏低/未明示+5",
+        "T2社区/多源印证(1源)+22"
+      ],
+      "trust_tier": "T2",
+      "verified_sources": [
+        "什么值得买·精选好价"
+      ],
+      "promo_warning": false,
+      "matched_tags": [],
+      "category": "电商补贴",
+      "title": "小米 17 Ultra 徕卡 5G手机 12+512 黑色 - 5608.4元",
+      "benefit": "小米 17 Ultra 徕卡 5G手机 12+512 黑色 - 5608.4元",
+      "steps": "5608.4元",
+      "added_date": "2026-12-26",
+      "deadline": "2027-01-02",
+      "source_name": "什么值得买·精选好价",
+      "source_url": "https://www.smzdm.com/p/188476553/"
+    },
+    {
+      "id": "deal-efc659f45c",
+      "tier": "B",
+      "score": 43,
+      "score_reasons": [
+        "收益偏低/未明示+5",
+        "T2社区/多源印证(1源)+22"
+      ],
+      "trust_tier": "T2",
+      "verified_sources": [
+        "什么值得买·精选好价"
+      ],
+      "promo_warning": false,
+      "matched_tags": [],
+      "category": "电商补贴",
+      "title": "真维斯 加绒加厚双面毛呢阔腿裤 - 39.9元（需买2件，需用券）",
+      "benefit": "真维斯 加绒加厚双面毛呢阔腿裤 - 39.9元（需买2件，需用券）",
+      "steps": "39.9元（需买2件，需用券）",
+      "added_date": "2026-12-26",
+      "deadline": "2027-01-02",
+      "source_name": "什么值得买·精选好价",
+      "source_url": "https://www.smzdm.com/p/188476590/"
+    },
+    {
+      "id": "deal-d665521461",
+      "tier": "B",
+      "score": 43,
+      "score_reasons": [
+        "收益偏低/未明示+5",
+        "T2社区/多源印证(1源)+22"
+      ],
+      "trust_tier": "T2",
+      "verified_sources": [
+        "什么值得买·精选好价"
+      ],
+      "promo_warning": false,
+      "matched_tags": [],
+      "category": "电商补贴",
+      "title": "拉菲古堡 巴斯克霞多丽干白葡萄酒 187ml - 5.9元",
+      "benefit": "拉菲古堡 巴斯克霞多丽干白葡萄酒 187ml - 5.9元",
+      "steps": "5.9元",
+      "added_date": "2026-12-26",
+      "deadline": "2027-01-02",
+      "source_name": "什么值得买·精选好价",
+      "source_url": "https://www.smzdm.com/p/188476638/"
+    },
+    {
+      "id": "deal-659976c36c",
+      "tier": "B",
+      "score": 43,
+      "score_reasons": [
+        "收益偏低/未明示+5",
+        "T2社区/多源印证(1源)+22"
+      ],
+      "trust_tier": "T2",
+      "verified_sources": [
+        "什么值得买·精选好价"
+      ],
+      "promo_warning": false,
+      "matched_tags": [],
+      "category": "电商补贴",
+      "title": "飞 卫生巾 极薄绵柔日夜用组合5包58片 - 11.9元（需用券）",
+      "benefit": "飞 卫生巾 极薄绵柔日夜用组合5包58片 - 11.9元（需用券）",
+      "steps": "11.9元（需用券）",
+      "added_date": "2026-12-26",
+      "deadline": "2027-01-02",
+      "source_name": "什么值得买·精选好价",
+      "source_url": "https://www.smzdm.com/p/188476255/"
     },
     {
       "id": "deal-295e21c305",
