@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-28 16:08 CST",
-  "count": 16,
+  "updated_at": "2026-12-28 22:52 CST",
+  "count": 27,
   "deals": [
     {
       "id": "deal-fe99dbbf6a",
@@ -347,6 +347,259 @@
       "deadline": "2027-01-02",
       "source_name": "什么值得买·精选好价",
       "source_url": "https://www.smzdm.com/p/188476255/"
+    },
+    {
+      "id": "deal-5c25421d4c",
+      "tier": "B",
+      "score": 43,
+      "score_reasons": [
+        "收益偏低/未明示+5",
+        "T2社区/多源印证(1源)+22"
+      ],
+      "trust_tier": "T2",
+      "verified_sources": [
+        "什么值得买·精选好价"
+      ],
+      "promo_warning": false,
+      "matched_tags": [],
+      "category": "电商补贴",
+      "title": "五粮液 第八代普五 52度 浓香型白酒 500ml×1瓶/2瓶 - 699元",
+      "benefit": "五粮液 第八代普五 52度 浓香型白酒 500ml×1瓶/2瓶 - 699元",
+      "steps": "699元",
+      "added_date": "2026-12-28",
+      "deadline": "2027-01-04",
+      "source_name": "什么值得买·精选好价",
+      "source_url": "https://www.smzdm.com/p/188530784/"
+    },
+    {
+      "id": "deal-be178b5246",
+      "tier": "B",
+      "score": 43,
+      "score_reasons": [
+        "收益偏低/未明示+5",
+        "T2社区/多源印证(1源)+22"
+      ],
+      "trust_tier": "T2",
+      "verified_sources": [
+        "什么值得买·精选好价"
+      ],
+      "promo_warning": false,
+      "matched_tags": [],
+      "category": "电商补贴",
+      "title": "佳果源 100%苹果汁 1L单瓶 - 4.66元",
+      "benefit": "佳果源 100%苹果汁 1L单瓶 - 4.66元",
+      "steps": "4.66元",
+      "added_date": "2026-12-28",
+      "deadline": "2027-01-04",
+      "source_name": "什么值得买·精选好价",
+      "source_url": "https://www.smzdm.com/p/188579385/"
+    },
+    {
+      "id": "deal-2012021606",
+      "tier": "B",
+      "score": 43,
+      "score_reasons": [
+        "收益偏低/未明示+5",
+        "T2社区/多源印证(1源)+22"
+      ],
+      "trust_tier": "T2",
+      "verified_sources": [
+        "什么值得买·精选好价"
+      ],
+      "promo_warning": false,
+      "matched_tags": [],
+      "category": "电商补贴",
+      "title": "雪中飞 三合一冲锋衣羽绒服（含羽绒内胆）特氟龙三防 800+高蓬 90%绒 - 199元（需用券）",
+      "benefit": "雪中飞 三合一冲锋衣羽绒服（含羽绒内胆）特氟龙三防 800+高蓬 90%绒 - 199元（需用券）",
+      "steps": "199元（需用券）",
+      "added_date": "2026-12-28",
+      "deadline": "2027-01-04",
+      "source_name": "什么值得买·精选好价",
+      "source_url": "https://www.smzdm.com/p/188579363/"
+    },
+    {
+      "id": "deal-b05d1ef3a7",
+      "tier": "B",
+      "score": 43,
+      "score_reasons": [
+        "收益偏低/未明示+5",
+        "T2社区/多源印证(1源)+22"
+      ],
+      "trust_tier": "T2",
+      "verified_sources": [
+        "什么值得买·精选好价"
+      ],
+      "promo_warning": false,
+      "matched_tags": [],
+      "category": "电商补贴",
+      "title": "盖亚农场 原味玉米糊 300g×3盒 杂粮低脂代餐 - 10.9元（需用券）",
+      "benefit": "盖亚农场 原味玉米糊 300g×3盒 杂粮低脂代餐 - 10.9元（需用券）",
+      "steps": "10.9元（需用券）",
+      "added_date": "2026-12-28",
+      "deadline": "2027-01-04",
+      "source_name": "什么值得买·精选好价",
+      "source_url": "https://www.smzdm.com/p/188579863/"
+    },
+    {
+      "id": "deal-ab096ba436",
+      "tier": "B",
+      "score": 43,
+      "score_reasons": [
+        "收益偏低/未明示+5",
+        "T2社区/多源印证(1源)+22"
+      ],
+      "trust_tier": "T2",
+      "verified_sources": [
+        "什么值得买·精选好价"
+      ],
+      "promo_warning": false,
+      "matched_tags": [],
+      "category": "电商补贴",
+      "title": "蕉内 男士秋冬直筒宽松运动裤卫 - 129元",
+      "benefit": "蕉内 男士秋冬直筒宽松运动裤卫 - 129元",
+      "steps": "129元",
+      "added_date": "2026-12-28",
+      "deadline": "2027-01-04",
+      "source_name": "什么值得买·精选好价",
+      "source_url": "https://www.smzdm.com/p/188580081/"
+    },
+    {
+      "id": "deal-506a2f5187",
+      "tier": "B",
+      "score": 43,
+      "score_reasons": [
+        "收益偏低/未明示+5",
+        "T2社区/多源印证(1源)+22"
+      ],
+      "trust_tier": "T2",
+      "verified_sources": [
+        "什么值得买·精选好价"
+      ],
+      "promo_warning": false,
+      "matched_tags": [],
+      "category": "电商补贴",
+      "title": "毕节 贵州经典 1942 酱香型白酒 53度 500ml×6瓶 - 297元（需用券）",
+      "benefit": "毕节 贵州经典 1942 酱香型白酒 53度 500ml×6瓶 - 297元（需用券）",
+      "steps": "297元（需用券）",
+      "added_date": "2026-12-28",
+      "deadline": "2027-01-04",
+      "source_name": "什么值得买·精选好价",
+      "source_url": "https://www.smzdm.com/p/188580213/"
+    },
+    {
+      "id": "deal-5cc360f709",
+      "tier": "B",
+      "score": 43,
+      "score_reasons": [
+        "收益偏低/未明示+5",
+        "T2社区/多源印证(1源)+22"
+      ],
+      "trust_tier": "T2",
+      "verified_sources": [
+        "什么值得买·精选好价"
+      ],
+      "promo_warning": false,
+      "matched_tags": [],
+      "category": "电商补贴",
+      "title": "追觅 Z10 0涂层全钢不锈钢电蒸锅 炖蒸涮煮一体 一人食 - 186.15元",
+      "benefit": "追觅 Z10 0涂层全钢不锈钢电蒸锅 炖蒸涮煮一体 一人食 - 186.15元",
+      "steps": "186.15元",
+      "added_date": "2026-12-28",
+      "deadline": "2027-01-04",
+      "source_name": "什么值得买·精选好价",
+      "source_url": "https://www.smzdm.com/p/188580054/"
+    },
+    {
+      "id": "deal-ac8284464e",
+      "tier": "B",
+      "score": 43,
+      "score_reasons": [
+        "收益偏低/未明示+5",
+        "T2社区/多源印证(1源)+22"
+      ],
+      "trust_tier": "T2",
+      "verified_sources": [
+        "什么值得买·精选好价"
+      ],
+      "promo_warning": false,
+      "matched_tags": [],
+      "category": "电商补贴",
+      "title": "虎邦 经典辣酱 香辣牛肉+麻辣牛肉+虎邦辣酱 130g×5瓶 - 20.8元（需用券）",
+      "benefit": "虎邦 经典辣酱 香辣牛肉+麻辣牛肉+虎邦辣酱 130g×5瓶 - 20.8元（需用券）",
+      "steps": "20.8元（需用券）",
+      "added_date": "2026-12-28",
+      "deadline": "2027-01-04",
+      "source_name": "什么值得买·精选好价",
+      "source_url": "https://www.smzdm.com/p/188580018/"
+    },
+    {
+      "id": "deal-9904bd4547",
+      "tier": "B",
+      "score": 43,
+      "score_reasons": [
+        "收益偏低/未明示+5",
+        "T2社区/多源印证(1源)+22"
+      ],
+      "trust_tier": "T2",
+      "verified_sources": [
+        "什么值得买·精选好价"
+      ],
+      "promo_warning": false,
+      "matched_tags": [],
+      "category": "电商补贴",
+      "title": "沃隆 坚果星球发财年货礼盒 1010g 买一送一 - 89.9元（需用券）",
+      "benefit": "沃隆 坚果星球发财年货礼盒 1010g 买一送一 - 89.9元（需用券）",
+      "steps": "89.9元（需用券）",
+      "added_date": "2026-12-28",
+      "deadline": "2027-01-04",
+      "source_name": "什么值得买·精选好价",
+      "source_url": "https://www.smzdm.com/p/188579936/"
+    },
+    {
+      "id": "deal-a30e7cb9a3",
+      "tier": "B",
+      "score": 43,
+      "score_reasons": [
+        "收益偏低/未明示+5",
+        "T2社区/多源印证(1源)+22"
+      ],
+      "trust_tier": "T2",
+      "verified_sources": [
+        "什么值得买·精选好价"
+      ],
+      "promo_warning": false,
+      "matched_tags": [],
+      "category": "电商补贴",
+      "title": "东方甄选 谷物DHA OMEGA-3鲜鸡蛋 大码 可生食 - 19.9元",
+      "benefit": "东方甄选 谷物DHA OMEGA-3鲜鸡蛋 大码 可生食 - 19.9元",
+      "steps": "19.9元",
+      "added_date": "2026-12-28",
+      "deadline": "2027-01-04",
+      "source_name": "什么值得买·精选好价",
+      "source_url": "https://www.smzdm.com/p/188579651/"
+    },
+    {
+      "id": "deal-2ab64ffa00",
+      "tier": "B",
+      "score": 43,
+      "score_reasons": [
+        "收益偏低/未明示+5",
+        "T2社区/多源印证(1源)+22"
+      ],
+      "trust_tier": "T2",
+      "verified_sources": [
+        "什么值得买·精选好价"
+      ],
+      "promo_warning": false,
+      "matched_tags": [],
+      "category": "电商补贴",
+      "title": "飞利浦 钻石3系 HX5171/01 声波电动牙刷 乔治款 - 134.31元",
+      "benefit": "飞利浦 钻石3系 HX5171/01 声波电动牙刷 乔治款 - 134.31元",
+      "steps": "134.31元",
+      "added_date": "2026-12-28",
+      "deadline": "2027-01-04",
+      "source_name": "什么值得买·精选好价",
+      "source_url": "https://www.smzdm.com/p/188579913/"
     },
     {
       "id": "deal-295e21c305",
