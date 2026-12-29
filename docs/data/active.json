@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-29 16:21 CST",
-  "count": 27,
+  "updated_at": "2026-12-29 21:59 CST",
+  "count": 38,
   "deals": [
     {
       "id": "deal-fe99dbbf6a",
@@ -600,6 +600,259 @@
       "deadline": "2027-01-04",
       "source_name": "什么值得买·精选好价",
       "source_url": "https://www.smzdm.com/p/188579913/"
+    },
+    {
+      "id": "deal-e19a0cdf3d",
+      "tier": "B",
+      "score": 43,
+      "score_reasons": [
+        "收益偏低/未明示+5",
+        "T2社区/多源印证(1源)+22"
+      ],
+      "trust_tier": "T2",
+      "verified_sources": [
+        "什么值得买·精选好价"
+      ],
+      "promo_warning": false,
+      "matched_tags": [],
+      "category": "电商补贴",
+      "title": "班尼路 内里加绒防风秋冬季宽松休闲夹克 - 34.9元（需用券）",
+      "benefit": "班尼路 内里加绒防风秋冬季宽松休闲夹克 - 34.9元（需用券）",
+      "steps": "34.9元（需用券）",
+      "added_date": "2026-12-29",
+      "deadline": "2027-01-05",
+      "source_name": "什么值得买·精选好价",
+      "source_url": "https://www.smzdm.com/p/188632549/"
+    },
+    {
+      "id": "deal-5b71377049",
+      "tier": "B",
+      "score": 43,
+      "score_reasons": [
+        "收益偏低/未明示+5",
+        "T2社区/多源印证(1源)+22"
+      ],
+      "trust_tier": "T2",
+      "verified_sources": [
+        "什么值得买·精选好价"
+      ],
+      "promo_warning": false,
+      "matched_tags": [],
+      "category": "电商补贴",
+      "title": "京鲜生 海南金钻凤梨 7.5斤 单果650g - 26.96元返10积分后",
+      "benefit": "京鲜生 海南金钻凤梨 7.5斤 单果650g - 26.96元返10积分后",
+      "steps": "26.96元返10积分后",
+      "added_date": "2026-12-29",
+      "deadline": "2027-01-05",
+      "source_name": "什么值得买·精选好价",
+      "source_url": "https://www.smzdm.com/p/188561646/"
+    },
+    {
+      "id": "deal-4d921a0d06",
+      "tier": "B",
+      "score": 43,
+      "score_reasons": [
+        "收益偏低/未明示+5",
+        "T2社区/多源印证(1源)+22"
+      ],
+      "trust_tier": "T2",
+      "verified_sources": [
+        "什么值得买·精选好价"
+      ],
+      "promo_warning": false,
+      "matched_tags": [],
+      "category": "电商补贴",
+      "title": "苏泊尔 KJ60D808A 蒸烤炸一体空气炸锅 6L - 110.11元",
+      "benefit": "苏泊尔 KJ60D808A 蒸烤炸一体空气炸锅 6L - 110.11元",
+      "steps": "110.11元",
+      "added_date": "2026-12-29",
+      "deadline": "2027-01-05",
+      "source_name": "什么值得买·精选好价",
+      "source_url": "https://www.smzdm.com/p/188633387/"
+    },
+    {
+      "id": "deal-4dae6b7e09",
+      "tier": "B",
+      "score": 43,
+      "score_reasons": [
+        "收益偏低/未明示+5",
+        "T2社区/多源印证(1源)+22"
+      ],
+      "trust_tier": "T2",
+      "verified_sources": [
+        "什么值得买·精选好价"
+      ],
+      "promo_warning": false,
+      "matched_tags": [],
+      "category": "电商补贴",
+      "title": "京东京造 彩虹 7号碱性电池 10节 - 2.84元（需用券）",
+      "benefit": "京东京造 彩虹 7号碱性电池 10节 - 2.84元（需用券）",
+      "steps": "2.84元（需用券）",
+      "added_date": "2026-12-29",
+      "deadline": "2027-01-05",
+      "source_name": "什么值得买·精选好价",
+      "source_url": "https://www.smzdm.com/p/188633352/"
+    },
+    {
+      "id": "deal-2d2f2bdb28",
+      "tier": "B",
+      "score": 43,
+      "score_reasons": [
+        "收益偏低/未明示+5",
+        "T2社区/多源印证(1源)+22"
+      ],
+      "trust_tier": "T2",
+      "verified_sources": [
+        "什么值得买·精选好价"
+      ],
+      "promo_warning": false,
+      "matched_tags": [],
+      "category": "电商补贴",
+      "title": "国家补贴、PLUS会员：苹果 MacBook Air M5(10+8核) 13英寸笔记本电脑 16GB内存 512GB硬盘 银色 70W充电器 - 7533.99元",
+      "benefit": "国家补贴、PLUS会员：苹果 MacBook Air M5(10+8核) 13英寸笔记本电脑 16G",
+      "steps": "7533.99元",
+      "added_date": "2026-12-29",
+      "deadline": "2027-01-05",
+      "source_name": "什么值得买·精选好价",
+      "source_url": "https://www.smzdm.com/p/188631862/"
+    },
+    {
+      "id": "deal-b24b2dce12",
+      "tier": "B",
+      "score": 43,
+      "score_reasons": [
+        "收益偏低/未明示+5",
+        "T2社区/多源印证(1源)+22"
+      ],
+      "trust_tier": "T2",
+      "verified_sources": [
+        "什么值得买·精选好价"
+      ],
+      "promo_warning": false,
+      "matched_tags": [],
+      "category": "电商补贴",
+      "title": "京东超市 惠选 新西兰原切牛窝骨 净重5斤(2袋) - 80.91元",
+      "benefit": "京东超市 惠选 新西兰原切牛窝骨 净重5斤(2袋) - 80.91元",
+      "steps": "80.91元",
+      "added_date": "2026-12-29",
+      "deadline": "2027-01-05",
+      "source_name": "什么值得买·精选好价",
+      "source_url": "https://www.smzdm.com/p/188603116/"
+    },
+    {
+      "id": "deal-dace706a57",
+      "tier": "B",
+      "score": 43,
+      "score_reasons": [
+        "收益偏低/未明示+5",
+        "T2社区/多源印证(1源)+22"
+      ],
+      "trust_tier": "T2",
+      "verified_sources": [
+        "什么值得买·精选好价"
+      ],
+      "promo_warning": false,
+      "matched_tags": [],
+      "category": "电商补贴",
+      "title": "智利拉宾斯车厘子 特大果3J 5斤(净重) 单果32mm 礼盒装 - 103元（需用券）",
+      "benefit": "智利拉宾斯车厘子 特大果3J 5斤(净重) 单果32mm 礼盒装 - 103元（需用券）",
+      "steps": "103元（需用券）",
+      "added_date": "2026-12-29",
+      "deadline": "2027-01-05",
+      "source_name": "什么值得买·精选好价",
+      "source_url": "https://www.smzdm.com/p/188633394/"
+    },
+    {
+      "id": "deal-a993ffdd65",
+      "tier": "B",
+      "score": 43,
+      "score_reasons": [
+        "收益偏低/未明示+5",
+        "T2社区/多源印证(1源)+22"
+      ],
+      "trust_tier": "T2",
+      "verified_sources": [
+        "什么值得买·精选好价"
+      ],
+      "promo_warning": false,
+      "matched_tags": [],
+      "category": "电商补贴",
+      "title": "京鲜生 四川春见耙耙柑 净重5斤 - 19.6元返10积分后",
+      "benefit": "京鲜生 四川春见耙耙柑 净重5斤 - 19.6元返10积分后",
+      "steps": "19.6元返10积分后",
+      "added_date": "2026-12-29",
+      "deadline": "2027-01-05",
+      "source_name": "什么值得买·精选好价",
+      "source_url": "https://www.smzdm.com/p/188605718/"
+    },
+    {
+      "id": "deal-56ddd95482",
+      "tier": "B",
+      "score": 43,
+      "score_reasons": [
+        "收益偏低/未明示+5",
+        "T2社区/多源印证(1源)+22"
+      ],
+      "trust_tier": "T2",
+      "verified_sources": [
+        "什么值得买·精选好价"
+      ],
+      "promo_warning": false,
+      "matched_tags": [],
+      "category": "电商补贴",
+      "title": "班尼路 男士冬季加绒透气保暖加厚长裤 - 54.9元（需用券）",
+      "benefit": "班尼路 男士冬季加绒透气保暖加厚长裤 - 54.9元（需用券）",
+      "steps": "54.9元（需用券）",
+      "added_date": "2026-12-29",
+      "deadline": "2027-01-05",
+      "source_name": "什么值得买·精选好价",
+      "source_url": "https://www.smzdm.com/p/188631899/"
+    },
+    {
+      "id": "deal-ec5773e5f9",
+      "tier": "B",
+      "score": 43,
+      "score_reasons": [
+        "收益偏低/未明示+5",
+        "T2社区/多源印证(1源)+22"
+      ],
+      "trust_tier": "T2",
+      "verified_sources": [
+        "什么值得买·精选好价"
+      ],
+      "promo_warning": false,
+      "matched_tags": [],
+      "category": "电商补贴",
+      "title": "维达 超韧手帕纸 4层8片 18包 无香便携 - 3.9元",
+      "benefit": "维达 超韧手帕纸 4层8片 18包 无香便携 - 3.9元",
+      "steps": "3.9元",
+      "added_date": "2026-12-29",
+      "deadline": "2027-01-05",
+      "source_name": "什么值得买·精选好价",
+      "source_url": "https://www.smzdm.com/p/188633462/"
+    },
+    {
+      "id": "deal-c30daf912a",
+      "tier": "B",
+      "score": 43,
+      "score_reasons": [
+        "收益偏低/未明示+5",
+        "T2社区/多源印证(1源)+22"
+      ],
+      "trust_tier": "T2",
+      "verified_sources": [
+        "什么值得买·精选好价"
+      ],
+      "promo_warning": false,
+      "matched_tags": [],
+      "category": "电商补贴",
+      "title": "京觅 澳洲原切牛腱子肉 净重3.2斤 - 118元",
+      "benefit": "京觅 澳洲原切牛腱子肉 净重3.2斤 - 118元",
+      "steps": "118元",
+      "added_date": "2026-12-29",
+      "deadline": "2027-01-05",
+      "source_name": "什么值得买·精选好价",
+      "source_url": "https://www.smzdm.com/p/188602960/"
     },
     {
       "id": "deal-295e21c305",
