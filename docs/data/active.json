@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-29 21:59 CST",
-  "count": 38,
+  "updated_at": "2026-12-30 03:59 CST",
+  "count": 41,
   "deals": [
     {
       "id": "deal-fe99dbbf6a",
@@ -71,6 +71,30 @@
       "deadline": "2026-12-31",
       "source_name": "美团城市攻略宝",
       "source_url": "https://source.meituan.com/meituan-member/surprise-pick-1"
+    },
+    {
+      "id": "deal-7c244ab345",
+      "tier": "B",
+      "score": 49,
+      "score_reasons": [
+        "收益偏低/未明示+5",
+        "T2社区/多源印证(1源)+22",
+        "全国普适+6"
+      ],
+      "trust_tier": "T2",
+      "verified_sources": [
+        "什么值得买·精选好价"
+      ],
+      "promo_warning": false,
+      "matched_tags": [],
+      "category": "电商补贴",
+      "title": "京东养车 标准洗车30分钟（轿车及小型SUV通用）湖北专享 - 19.9元",
+      "benefit": "京东养车 标准洗车30分钟（轿车及小型SUV通用）湖北专享 - 19.9元",
+      "steps": "19.9元",
+      "added_date": "2026-12-30",
+      "deadline": "2027-01-06",
+      "source_name": "什么值得买·精选好价",
+      "source_url": "https://www.smzdm.com/p/188642976/"
     },
     {
       "id": "deal-53599d122f",
@@ -853,6 +877,52 @@
       "deadline": "2027-01-05",
       "source_name": "什么值得买·精选好价",
       "source_url": "https://www.smzdm.com/p/188602960/"
+    },
+    {
+      "id": "deal-4c77799ba0",
+      "tier": "B",
+      "score": 43,
+      "score_reasons": [
+        "收益偏低/未明示+5",
+        "T2社区/多源印证(1源)+22"
+      ],
+      "trust_tier": "T2",
+      "verified_sources": [
+        "什么值得买·精选好价"
+      ],
+      "promo_warning": false,
+      "matched_tags": [],
+      "category": "电商补贴",
+      "title": "一加 15T 16GB+512GB 第五代骁龙8至尊版 纯粹可可 - 3614.85元（需用券）",
+      "benefit": "一加 15T 16GB+512GB 第五代骁龙8至尊版 纯粹可可 - 3614.85元（需用券）",
+      "steps": "3614.85元（需用券）",
+      "added_date": "2026-12-30",
+      "deadline": "2027-01-06",
+      "source_name": "什么值得买·精选好价",
+      "source_url": "https://www.smzdm.com/p/188642866/"
+    },
+    {
+      "id": "deal-7573142bcb",
+      "tier": "B",
+      "score": 43,
+      "score_reasons": [
+        "收益偏低/未明示+5",
+        "T2社区/多源印证(1源)+22"
+      ],
+      "trust_tier": "T2",
+      "verified_sources": [
+        "什么值得买·精选好价"
+      ],
+      "promo_warning": false,
+      "matched_tags": [],
+      "category": "电商补贴",
+      "title": "马克华菲 奥粒绒加绒加厚直筒休闲长裤 - 74.9元（需用券）",
+      "benefit": "马克华菲 奥粒绒加绒加厚直筒休闲长裤 - 74.9元（需用券）",
+      "steps": "74.9元（需用券）",
+      "added_date": "2026-12-30",
+      "deadline": "2027-01-06",
+      "source_name": "什么值得买·精选好价",
+      "source_url": "https://www.smzdm.com/p/188642674/"
     },
     {
       "id": "deal-295e21c305",
