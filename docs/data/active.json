@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-30 15:56 CST",
-  "count": 41,
+  "updated_at": "2026-12-30 21:11 CST",
+  "count": 53,
   "deals": [
     {
       "id": "deal-fe99dbbf6a",
@@ -71,6 +71,29 @@
       "deadline": "2026-12-31",
       "source_name": "美团城市攻略宝",
       "source_url": "https://source.meituan.com/meituan-member/surprise-pick-1"
+    },
+    {
+      "id": "deal-0343f66633",
+      "tier": "A",
+      "score": 60,
+      "score_reasons": [
+        "中等收益(约12元)+22",
+        "T2社区/多源印证(1源)+22"
+      ],
+      "trust_tier": "T2",
+      "verified_sources": [
+        "什么值得买·精选好价"
+      ],
+      "promo_warning": false,
+      "matched_tags": [],
+      "category": "电商补贴",
+      "title": "福临门 新疆中筋小麦粉 2斤 - 0.01元（需用券）",
+      "benefit": "福临门 新疆中筋小麦粉 2斤 - 0.01元（需用券）",
+      "steps": "0.01元（需用券）",
+      "added_date": "2026-12-30",
+      "deadline": "2027-01-06",
+      "source_name": "什么值得买·精选好价",
+      "source_url": "https://www.smzdm.com/p/188680216/"
     },
     {
       "id": "deal-7c244ab345",
@@ -923,6 +946,259 @@
       "deadline": "2027-01-06",
       "source_name": "什么值得买·精选好价",
       "source_url": "https://www.smzdm.com/p/188642674/"
+    },
+    {
+      "id": "deal-6dfd86e0e7",
+      "tier": "B",
+      "score": 43,
+      "score_reasons": [
+        "收益偏低/未明示+5",
+        "T2社区/多源印证(1源)+22"
+      ],
+      "trust_tier": "T2",
+      "verified_sources": [
+        "什么值得买·精选好价"
+      ],
+      "promo_warning": false,
+      "matched_tags": [],
+      "category": "电商补贴",
+      "title": "班尼路 秋冬季男装外套盲盒福袋 - 24.9元（需买2件，需用券）",
+      "benefit": "班尼路 秋冬季男装外套盲盒福袋 - 24.9元（需买2件，需用券）",
+      "steps": "24.9元（需买2件，需用券）",
+      "added_date": "2026-12-30",
+      "deadline": "2027-01-06",
+      "source_name": "什么值得买·精选好价",
+      "source_url": "https://www.smzdm.com/p/188680292/"
+    },
+    {
+      "id": "deal-c78edd767a",
+      "tier": "B",
+      "score": 43,
+      "score_reasons": [
+        "收益偏低/未明示+5",
+        "T2社区/多源印证(1源)+22"
+      ],
+      "trust_tier": "T2",
+      "verified_sources": [
+        "什么值得买·精选好价"
+      ],
+      "promo_warning": false,
+      "matched_tags": [],
+      "category": "电商补贴",
+      "title": "雪花 全麦5号啤酒 330ml×6听 - 9.9元",
+      "benefit": "雪花 全麦5号啤酒 330ml×6听 - 9.9元",
+      "steps": "9.9元",
+      "added_date": "2026-12-30",
+      "deadline": "2027-01-06",
+      "source_name": "什么值得买·精选好价",
+      "source_url": "https://www.smzdm.com/p/188680572/"
+    },
+    {
+      "id": "deal-6acd22a697",
+      "tier": "B",
+      "score": 43,
+      "score_reasons": [
+        "收益偏低/未明示+5",
+        "T2社区/多源印证(1源)+22"
+      ],
+      "trust_tier": "T2",
+      "verified_sources": [
+        "什么值得买·精选好价"
+      ],
+      "promo_warning": false,
+      "matched_tags": [],
+      "category": "电商补贴",
+      "title": "光明 优加纯牛奶 250ml×12盒 - 17.46元（需用券）",
+      "benefit": "光明 优加纯牛奶 250ml×12盒 - 17.46元（需用券）",
+      "steps": "17.46元（需用券）",
+      "added_date": "2026-12-30",
+      "deadline": "2027-01-06",
+      "source_name": "什么值得买·精选好价",
+      "source_url": "https://www.smzdm.com/p/188680570/"
+    },
+    {
+      "id": "deal-4a61d41c3e",
+      "tier": "B",
+      "score": 43,
+      "score_reasons": [
+        "收益偏低/未明示+5",
+        "T2社区/多源印证(1源)+22"
+      ],
+      "trust_tier": "T2",
+      "verified_sources": [
+        "什么值得买·精选好价"
+      ],
+      "promo_warning": false,
+      "matched_tags": [],
+      "category": "电商补贴",
+      "title": "美丽雅 抗菌洗碗海绵 金刚砂百洁布厨房抹布 6片 - 1.9元（需用券）",
+      "benefit": "美丽雅 抗菌洗碗海绵 金刚砂百洁布厨房抹布 6片 - 1.9元（需用券）",
+      "steps": "1.9元（需用券）",
+      "added_date": "2026-12-30",
+      "deadline": "2027-01-06",
+      "source_name": "什么值得买·精选好价",
+      "source_url": "https://www.smzdm.com/p/188679668/"
+    },
+    {
+      "id": "deal-061dad9066",
+      "tier": "B",
+      "score": 43,
+      "score_reasons": [
+        "收益偏低/未明示+5",
+        "T2社区/多源印证(1源)+22"
+      ],
+      "trust_tier": "T2",
+      "verified_sources": [
+        "什么值得买·精选好价"
+      ],
+      "promo_warning": false,
+      "matched_tags": [],
+      "category": "电商补贴",
+      "title": "京东京造 羊羔绒男款加绒保暖运动长裤 深绿灰 - 69元",
+      "benefit": "京东京造 羊羔绒男款加绒保暖运动长裤 深绿灰 - 69元",
+      "steps": "69元",
+      "added_date": "2026-12-30",
+      "deadline": "2027-01-06",
+      "source_name": "什么值得买·精选好价",
+      "source_url": "https://www.smzdm.com/p/188680555/"
+    },
+    {
+      "id": "deal-4b8d27f187",
+      "tier": "B",
+      "score": 43,
+      "score_reasons": [
+        "收益偏低/未明示+5",
+        "T2社区/多源印证(1源)+22"
+      ],
+      "trust_tier": "T2",
+      "verified_sources": [
+        "什么值得买·精选好价"
+      ],
+      "promo_warning": false,
+      "matched_tags": [],
+      "category": "电商补贴",
+      "title": "坦博尔 男士加厚保暖羽绒服 - 314.62元（需用券）",
+      "benefit": "坦博尔 男士加厚保暖羽绒服 - 314.62元（需用券）",
+      "steps": "314.62元（需用券）",
+      "added_date": "2026-12-30",
+      "deadline": "2027-01-06",
+      "source_name": "什么值得买·精选好价",
+      "source_url": "https://www.smzdm.com/p/188680586/"
+    },
+    {
+      "id": "deal-b7cd2a3fdf",
+      "tier": "B",
+      "score": 43,
+      "score_reasons": [
+        "收益偏低/未明示+5",
+        "T2社区/多源印证(1源)+22"
+      ],
+      "trust_tier": "T2",
+      "verified_sources": [
+        "什么值得买·精选好价"
+      ],
+      "promo_warning": false,
+      "matched_tags": [],
+      "category": "电商补贴",
+      "title": "现代牧业 100%生牛乳纯牛奶 200ml×24盒 - 29.9元",
+      "benefit": "现代牧业 100%生牛乳纯牛奶 200ml×24盒 - 29.9元",
+      "steps": "29.9元",
+      "added_date": "2026-12-30",
+      "deadline": "2027-01-06",
+      "source_name": "什么值得买·精选好价",
+      "source_url": "https://www.smzdm.com/p/188680304/"
+    },
+    {
+      "id": "deal-5d0025e393",
+      "tier": "B",
+      "score": 43,
+      "score_reasons": [
+        "收益偏低/未明示+5",
+        "T2社区/多源印证(1源)+22"
+      ],
+      "trust_tier": "T2",
+      "verified_sources": [
+        "什么值得买·精选好价"
+      ],
+      "promo_warning": false,
+      "matched_tags": [],
+      "category": "电商补贴",
+      "title": "限地区：特仑苏 有机纯牛奶 200ml×24盒 - 26.51元（需用券）",
+      "benefit": "限地区：特仑苏 有机纯牛奶 200ml×24盒 - 26.51元（需用券）",
+      "steps": "26.51元（需用券）",
+      "added_date": "2026-12-30",
+      "deadline": "2027-01-06",
+      "source_name": "什么值得买·精选好价",
+      "source_url": "https://www.smzdm.com/p/188680807/"
+    },
+    {
+      "id": "deal-d55b7b288b",
+      "tier": "B",
+      "score": 43,
+      "score_reasons": [
+        "收益偏低/未明示+5",
+        "T2社区/多源印证(1源)+22"
+      ],
+      "trust_tier": "T2",
+      "verified_sources": [
+        "什么值得买·精选好价"
+      ],
+      "promo_warning": false,
+      "matched_tags": [],
+      "category": "电商补贴",
+      "title": "维达 细韧 3层 110抽×60包 - 59.79元",
+      "benefit": "维达 细韧 3层 110抽×60包 - 59.79元",
+      "steps": "59.79元",
+      "added_date": "2026-12-30",
+      "deadline": "2027-01-06",
+      "source_name": "什么值得买·精选好价",
+      "source_url": "https://www.smzdm.com/p/188680381/"
+    },
+    {
+      "id": "deal-04157dbd0b",
+      "tier": "B",
+      "score": 43,
+      "score_reasons": [
+        "收益偏低/未明示+5",
+        "T2社区/多源印证(1源)+22"
+      ],
+      "trust_tier": "T2",
+      "verified_sources": [
+        "什么值得买·精选好价"
+      ],
+      "promo_warning": false,
+      "matched_tags": [],
+      "category": "电商补贴",
+      "title": "三枪 男女同款 100%新疆纯棉抗静电保暖内衣 231g 2件装 - 59.5元（需用券）",
+      "benefit": "三枪 男女同款 100%新疆纯棉抗静电保暖内衣 231g 2件装 - 59.5元（需用券）",
+      "steps": "59.5元（需用券）",
+      "added_date": "2026-12-30",
+      "deadline": "2027-01-06",
+      "source_name": "什么值得买·精选好价",
+      "source_url": "https://www.smzdm.com/p/188680321/"
+    },
+    {
+      "id": "deal-9df482e6e3",
+      "tier": "B",
+      "score": 43,
+      "score_reasons": [
+        "收益偏低/未明示+5",
+        "T2社区/多源印证(1源)+22"
+      ],
+      "trust_tier": "T2",
+      "verified_sources": [
+        "什么值得买·精选好价"
+      ],
+      "promo_warning": false,
+      "matched_tags": [],
+      "category": "电商补贴",
+      "title": "双枪 100%纯钛小方筷 5双 银灰钛纹 - 34.5元（需用券）",
+      "benefit": "双枪 100%纯钛小方筷 5双 银灰钛纹 - 34.5元（需用券）",
+      "steps": "34.5元（需用券）",
+      "added_date": "2026-12-30",
+      "deadline": "2027-01-06",
+      "source_name": "什么值得买·精选好价",
+      "source_url": "https://www.smzdm.com/p/188679612/"
     },
     {
       "id": "deal-295e21c305",
