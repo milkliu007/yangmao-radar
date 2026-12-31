@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-31 03:34 CST",
-  "count": 53,
+  "updated_at": "2026-12-31 15:58 CST",
+  "count": 64,
   "deals": [
     {
       "id": "deal-fe99dbbf6a",
@@ -1199,6 +1199,259 @@
       "deadline": "2027-01-06",
       "source_name": "什么值得买·精选好价",
       "source_url": "https://www.smzdm.com/p/188679612/"
+    },
+    {
+      "id": "deal-1feb92a965",
+      "tier": "B",
+      "score": 43,
+      "score_reasons": [
+        "收益偏低/未明示+5",
+        "T2社区/多源印证(1源)+22"
+      ],
+      "trust_tier": "T2",
+      "verified_sources": [
+        "什么值得买·精选好价"
+      ],
+      "promo_warning": false,
+      "matched_tags": [],
+      "category": "电商补贴",
+      "title": "薇诺娜宝贝 宝贝儿童唇膏 1.4g - 7.35元",
+      "benefit": "薇诺娜宝贝 宝贝儿童唇膏 1.4g - 7.35元",
+      "steps": "7.35元",
+      "added_date": "2026-12-31",
+      "deadline": "2027-01-07",
+      "source_name": "什么值得买·精选好价",
+      "source_url": "https://www.smzdm.com/p/188714785/"
+    },
+    {
+      "id": "deal-3553d0bed8",
+      "tier": "B",
+      "score": 43,
+      "score_reasons": [
+        "收益偏低/未明示+5",
+        "T2社区/多源印证(1源)+22"
+      ],
+      "trust_tier": "T2",
+      "verified_sources": [
+        "什么值得买·精选好价"
+      ],
+      "promo_warning": false,
+      "matched_tags": [],
+      "category": "电商补贴",
+      "title": "中国黄金 无事牌古法套链 计价约6.28克 - 5183.54元（825.4元/g）",
+      "benefit": "中国黄金 无事牌古法套链 计价约6.28克 - 5183.54元（825.4元/g）",
+      "steps": "5183.54元（825.4元/g）",
+      "added_date": "2026-12-31",
+      "deadline": "2027-01-07",
+      "source_name": "什么值得买·精选好价",
+      "source_url": "https://www.smzdm.com/p/188714004/"
+    },
+    {
+      "id": "deal-a8723958bd",
+      "tier": "B",
+      "score": 43,
+      "score_reasons": [
+        "收益偏低/未明示+5",
+        "T2社区/多源印证(1源)+22"
+      ],
+      "trust_tier": "T2",
+      "verified_sources": [
+        "什么值得买·精选好价"
+      ],
+      "promo_warning": false,
+      "matched_tags": [],
+      "category": "电商补贴",
+      "title": "优衣库 HEATTECH袜子男装 488149 红色 - 15.1元",
+      "benefit": "优衣库 HEATTECH袜子男装 488149 红色 - 15.1元",
+      "steps": "15.1元",
+      "added_date": "2026-12-31",
+      "deadline": "2027-01-07",
+      "source_name": "什么值得买·精选好价",
+      "source_url": "https://www.smzdm.com/p/188714620/"
+    },
+    {
+      "id": "deal-4a1296e1d6",
+      "tier": "B",
+      "score": 43,
+      "score_reasons": [
+        "收益偏低/未明示+5",
+        "T2社区/多源印证(1源)+22"
+      ],
+      "trust_tier": "T2",
+      "verified_sources": [
+        "什么值得买·精选好价"
+      ],
+      "promo_warning": false,
+      "matched_tags": [],
+      "category": "电商补贴",
+      "title": "科沃斯 DJX28 mini2 扫拖一体机 上下水版 - 780元",
+      "benefit": "科沃斯 DJX28 mini2 扫拖一体机 上下水版 - 780元",
+      "steps": "780元",
+      "added_date": "2026-12-31",
+      "deadline": "2027-01-07",
+      "source_name": "什么值得买·精选好价",
+      "source_url": "https://www.smzdm.com/p/188714201/"
+    },
+    {
+      "id": "deal-0e537fa17f",
+      "tier": "B",
+      "score": 43,
+      "score_reasons": [
+        "收益偏低/未明示+5",
+        "T2社区/多源印证(1源)+22"
+      ],
+      "trust_tier": "T2",
+      "verified_sources": [
+        "什么值得买·精选好价"
+      ],
+      "promo_warning": false,
+      "matched_tags": [],
+      "category": "电商补贴",
+      "title": "科沃斯 窗宝 W2S 擦窗机器人 - 636.7元",
+      "benefit": "科沃斯 窗宝 W2S 擦窗机器人 - 636.7元",
+      "steps": "636.7元",
+      "added_date": "2026-12-31",
+      "deadline": "2027-01-07",
+      "source_name": "什么值得买·精选好价",
+      "source_url": "https://www.smzdm.com/p/188714687/"
+    },
+    {
+      "id": "deal-a08732b3f9",
+      "tier": "B",
+      "score": 43,
+      "score_reasons": [
+        "收益偏低/未明示+5",
+        "T2社区/多源印证(1源)+22"
+      ],
+      "trust_tier": "T2",
+      "verified_sources": [
+        "什么值得买·精选好价"
+      ],
+      "promo_warning": false,
+      "matched_tags": [],
+      "category": "电商补贴",
+      "title": "海天 薄盐礼盒 生抽酱油 605g×2+蚝油 520g+料酒 500ml - 11.5元",
+      "benefit": "海天 薄盐礼盒 生抽酱油 605g×2+蚝油 520g+料酒 500ml - 11.5元",
+      "steps": "11.5元",
+      "added_date": "2026-12-31",
+      "deadline": "2027-01-07",
+      "source_name": "什么值得买·精选好价",
+      "source_url": "https://www.smzdm.com/p/188714154/"
+    },
+    {
+      "id": "deal-ff13e6250a",
+      "tier": "B",
+      "score": 43,
+      "score_reasons": [
+        "收益偏低/未明示+5",
+        "T2社区/多源印证(1源)+22"
+      ],
+      "trust_tier": "T2",
+      "verified_sources": [
+        "什么值得买·精选好价"
+      ],
+      "promo_warning": false,
+      "matched_tags": [],
+      "category": "电商补贴",
+      "title": "京东京造 极寒三防 95鹅绒男女中长款派克羽绒服 800蓬 黑色 - 799元（需用券）",
+      "benefit": "京东京造 极寒三防 95鹅绒男女中长款派克羽绒服 800蓬 黑色 - 799元（需用券）",
+      "steps": "799元（需用券）",
+      "added_date": "2026-12-31",
+      "deadline": "2027-01-07",
+      "source_name": "什么值得买·精选好价",
+      "source_url": "https://www.smzdm.com/p/188714447/"
+    },
+    {
+      "id": "deal-6b5446a2df",
+      "tier": "B",
+      "score": 43,
+      "score_reasons": [
+        "收益偏低/未明示+5",
+        "T2社区/多源印证(1源)+22"
+      ],
+      "trust_tier": "T2",
+      "verified_sources": [
+        "什么值得买·精选好价"
+      ],
+      "promo_warning": false,
+      "matched_tags": [],
+      "category": "电商补贴",
+      "title": "促销活动：京东图书新年开门红满300-120 - （自营好书大促 书单丰富可选）",
+      "benefit": "促销活动：京东图书新年开门红满300-120 - （自营好书大促 书单丰富可选）",
+      "steps": "（自营好书大促 书单丰富可选）",
+      "added_date": "2026-12-31",
+      "deadline": "2027-01-07",
+      "source_name": "什么值得买·精选好价",
+      "source_url": "https://www.smzdm.com/p/188714868/"
+    },
+    {
+      "id": "deal-540a252932",
+      "tier": "B",
+      "score": 43,
+      "score_reasons": [
+        "收益偏低/未明示+5",
+        "T2社区/多源印证(1源)+22"
+      ],
+      "trust_tier": "T2",
+      "verified_sources": [
+        "什么值得买·精选好价"
+      ],
+      "promo_warning": false,
+      "matched_tags": [],
+      "category": "电商补贴",
+      "title": "纽仕兰 新西兰进口 4.0蛋白草饲全脂纯牛奶 250ml×24盒 - 52.66元",
+      "benefit": "纽仕兰 新西兰进口 4.0蛋白草饲全脂纯牛奶 250ml×24盒 - 52.66元",
+      "steps": "52.66元",
+      "added_date": "2026-12-31",
+      "deadline": "2027-01-07",
+      "source_name": "什么值得买·精选好价",
+      "source_url": "https://www.smzdm.com/p/188714900/"
+    },
+    {
+      "id": "deal-862b59fcaf",
+      "tier": "B",
+      "score": 43,
+      "score_reasons": [
+        "收益偏低/未明示+5",
+        "T2社区/多源印证(1源)+22"
+      ],
+      "trust_tier": "T2",
+      "verified_sources": [
+        "什么值得买·精选好价"
+      ],
+      "promo_warning": false,
+      "matched_tags": [],
+      "category": "电商补贴",
+      "title": "福临门 金阙谣 浓香压榨一级花生油 6.18L - 85.74元（需用券）",
+      "benefit": "福临门 金阙谣 浓香压榨一级花生油 6.18L - 85.74元（需用券）",
+      "steps": "85.74元（需用券）",
+      "added_date": "2026-12-31",
+      "deadline": "2027-01-07",
+      "source_name": "什么值得买·精选好价",
+      "source_url": "https://www.smzdm.com/p/188714511/"
+    },
+    {
+      "id": "deal-8e270f7fbf",
+      "tier": "B",
+      "score": 43,
+      "score_reasons": [
+        "收益偏低/未明示+5",
+        "T2社区/多源印证(1源)+22"
+      ],
+      "trust_tier": "T2",
+      "verified_sources": [
+        "什么值得买·精选好价"
+      ],
+      "promo_warning": false,
+      "matched_tags": [],
+      "category": "电商补贴",
+      "title": "Ubras 羽绒化轻暖 女士保暖内衣套装 - 71元",
+      "benefit": "Ubras 羽绒化轻暖 女士保暖内衣套装 - 71元",
+      "steps": "71元",
+      "added_date": "2026-12-31",
+      "deadline": "2027-01-07",
+      "source_name": "什么值得买·精选好价",
+      "source_url": "https://www.smzdm.com/p/188714890/"
     },
     {
       "id": "deal-295e21c305",
