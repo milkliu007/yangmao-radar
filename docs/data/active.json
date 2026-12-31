@@ -1,77 +1,7 @@
 {
-  "updated_at": "2026-12-31 21:30 CST",
-  "count": 74,
+  "updated_at": "2027-01-01 03:52 CST",
+  "count": 81,
   "deals": [
-    {
-      "id": "deal-fe99dbbf6a",
-      "tier": "S",
-      "score": 82,
-      "score_reasons": [
-        "大额收益(约500元)+38",
-        "T2社区/多源印证(1源)+22",
-        "全国普适+6"
-      ],
-      "trust_tier": "T2",
-      "verified_sources": [
-        "搜狐国补汇总"
-      ],
-      "promo_warning": false,
-      "matched_tags": [],
-      "category": "电商补贴",
-      "title": "2026第四批消费品以旧换新国补（家电/数码）",
-      "benefit": "数码手机平板等最高补贴 500 元，家电大件结算直减",
-      "steps": "京东 App 搜「国补960」「数码588」「家电588」或淘宝认准「国家补贴」标识结算立减；同一身份证家电/数码全年各限 1 次，各地资金池额度用完即止。",
-      "added_date": "2026-11-22",
-      "deadline": "2026-12-31",
-      "source_name": "搜狐国补汇总",
-      "source_url": "https://m.sohu.com/a/1104168106_120815119?scm=10001.325_13-325_13.0.0-0-0-0-0.5_1334"
-    },
-    {
-      "id": "deal-b59259ee92",
-      "tier": "S",
-      "score": 76,
-      "score_reasons": [
-        "大额收益(约60元)+38",
-        "T2社区/多源印证(1源)+22"
-      ],
-      "trust_tier": "T2",
-      "verified_sources": [
-        "什么值得买"
-      ],
-      "promo_warning": false,
-      "matched_tags": [],
-      "category": "电商补贴",
-      "title": "网易云联合年卡（买一得八）及主流影音会员低价",
-      "benefit": "网易云 228 元得 8 项会员（含爱奇艺/京东 PLUS/B 站等）；QQ 音乐 99 元/年；芒果 TV 约 55.8 元/年",
-      "steps": "网易云 App 会员中心直开联合年卡；QQ 音乐选年费+网银/财付通支付享 99 元（记得关自动续费）；官方手机号直充避免第三方封号风险。",
-      "added_date": "2026-11-22",
-      "deadline": "2026-12-31",
-      "source_name": "什么值得买",
-      "source_url": "https://post.smzdm.com/talk/p/avgrkep9/"
-    },
-    {
-      "id": "deal-df36a12467",
-      "tier": "A",
-      "score": 66,
-      "score_reasons": [
-        "中等收益(约12元)+22",
-        "T1官方直出+28"
-      ],
-      "trust_tier": "T1",
-      "verified_sources": [
-        "美团城市攻略宝"
-      ],
-      "promo_warning": false,
-      "matched_tags": [],
-      "category": "本地生活",
-      "title": "美团会员「惊喜多选 1」每周 0 元领饮品权益",
-      "benefit": "每周 0 元任选 1 项权益（覆盖蜜雪/古茗/喜茶/瑞幸/星巴克等）",
-      "steps": "美团 L3+ 会员在美团 App 搜索「惊喜多选1」进入会员 666 页面，每周五 0 点刷新权益池，直领类权益直接领。",
-      "added_date": "2026-11-22",
-      "deadline": "2026-12-31",
-      "source_name": "美团城市攻略宝",
-      "source_url": "https://source.meituan.com/meituan-member/surprise-pick-1"
-    },
     {
       "id": "deal-0343f66633",
       "tier": "A",
@@ -1684,28 +1614,257 @@
       "source_url": "https://www.smzdm.com/p/188730021/"
     },
     {
-      "id": "deal-295e21c305",
+      "id": "deal-f0960beee6",
       "tier": "B",
-      "score": 37,
+      "score": 43,
       "score_reasons": [
         "收益偏低/未明示+5",
-        "T2社区/多源印证(1源)+22",
-        "有前置门槛-6"
+        "T2社区/多源印证(1源)+22"
       ],
       "trust_tier": "T2",
       "verified_sources": [
-        "搜狐银行线报"
+        "什么值得买·精选好价"
       ],
       "promo_warning": false,
       "matched_tags": [],
-      "category": "银行支付",
-      "title": "建行龙卡正青春卡云闪付随机立减",
-      "benefit": "云闪付消费满 20 元随机立减",
-      "steps": "需持有建设银行龙卡正青春卡，日常消费通过云闪付付款即可触发随机立减。",
-      "added_date": "2026-11-22",
-      "deadline": "2026-12-31",
-      "source_name": "搜狐银行线报",
-      "source_url": "https://www.sohu.com/a/1087909776_120967551"
+      "category": "电商补贴",
+      "title": "七彩虹 PD240W 双头type-C编织充电线 1m - 9.9元（需买2件，需用券）",
+      "benefit": "七彩虹 PD240W 双头type-C编织充电线 1m - 9.9元（需买2件，需用券）",
+      "steps": "9.9元（需买2件，需用券）",
+      "added_date": "2027-01-01",
+      "deadline": "2027-01-08",
+      "source_name": "什么值得买·精选好价",
+      "source_url": "https://www.smzdm.com/p/188747095/"
+    },
+    {
+      "id": "deal-7639486be0",
+      "tier": "B",
+      "score": 43,
+      "score_reasons": [
+        "收益偏低/未明示+5",
+        "T2社区/多源印证(1源)+22"
+      ],
+      "trust_tier": "T2",
+      "verified_sources": [
+        "什么值得买·精选好价"
+      ],
+      "promo_warning": false,
+      "matched_tags": [],
+      "category": "电商补贴",
+      "title": "东芝 大白梨黑金版 GR-RF639WI-PM1 十字门冰箱 600L - 6708.5元",
+      "benefit": "东芝 大白梨黑金版 GR-RF639WI-PM1 十字门冰箱 600L - 6708.5元",
+      "steps": "6708.5元",
+      "added_date": "2027-01-01",
+      "deadline": "2027-01-08",
+      "source_name": "什么值得买·精选好价",
+      "source_url": "https://www.smzdm.com/p/188747086/"
+    },
+    {
+      "id": "deal-7fe45b2b51",
+      "tier": "B",
+      "score": 43,
+      "score_reasons": [
+        "收益偏低/未明示+5",
+        "T2社区/多源印证(1源)+22"
+      ],
+      "trust_tier": "T2",
+      "verified_sources": [
+        "什么值得买·精选好价"
+      ],
+      "promo_warning": false,
+      "matched_tags": [],
+      "category": "电商补贴",
+      "title": "洽洽 坚果进化论每日坚果 750g/30袋 - 29.45元（需买2件，需用券）",
+      "benefit": "洽洽 坚果进化论每日坚果 750g/30袋 - 29.45元（需买2件，需用券）",
+      "steps": "29.45元（需买2件，需用券）",
+      "added_date": "2027-01-01",
+      "deadline": "2027-01-08",
+      "source_name": "什么值得买·精选好价",
+      "source_url": "https://www.smzdm.com/p/188747075/"
+    },
+    {
+      "id": "deal-db6a60f8bb",
+      "tier": "B",
+      "score": 43,
+      "score_reasons": [
+        "收益偏低/未明示+5",
+        "T2社区/多源印证(1源)+22"
+      ],
+      "trust_tier": "T2",
+      "verified_sources": [
+        "什么值得买·精选好价"
+      ],
+      "promo_warning": false,
+      "matched_tags": [],
+      "category": "电商补贴",
+      "title": "追觅 F60 家用空气炸锅蒸烤一体机 7L - 505.67元（需用券）",
+      "benefit": "追觅 F60 家用空气炸锅蒸烤一体机 7L - 505.67元（需用券）",
+      "steps": "505.67元（需用券）",
+      "added_date": "2027-01-01",
+      "deadline": "2027-01-08",
+      "source_name": "什么值得买·精选好价",
+      "source_url": "https://www.smzdm.com/p/188747056/"
+    },
+    {
+      "id": "deal-5b061f7e78",
+      "tier": "B",
+      "score": 43,
+      "score_reasons": [
+        "收益偏低/未明示+5",
+        "T2社区/多源印证(1源)+22"
+      ],
+      "trust_tier": "T2",
+      "verified_sources": [
+        "什么值得买·精选好价"
+      ],
+      "promo_warning": false,
+      "matched_tags": [],
+      "category": "电商补贴",
+      "title": "趣尝鲜 智利车厘子 4J级 32-34mm 5斤装 - 161.13元（需用券）",
+      "benefit": "趣尝鲜 智利车厘子 4J级 32-34mm 5斤装 - 161.13元（需用券）",
+      "steps": "161.13元（需用券）",
+      "added_date": "2027-01-01",
+      "deadline": "2027-01-08",
+      "source_name": "什么值得买·精选好价",
+      "source_url": "https://www.smzdm.com/p/188746948/"
+    },
+    {
+      "id": "deal-4ae6e24e76",
+      "tier": "B",
+      "score": 43,
+      "score_reasons": [
+        "收益偏低/未明示+5",
+        "T2社区/多源印证(1源)+22"
+      ],
+      "trust_tier": "T2",
+      "verified_sources": [
+        "什么值得买·精选好价"
+      ],
+      "promo_warning": false,
+      "matched_tags": [],
+      "category": "电商补贴",
+      "title": "一加 Ace 7 Pro 第五代骁龙8至尊版 2亿像素185Hz学生游戏手机 - 3631元",
+      "benefit": "一加 Ace 7 Pro 第五代骁龙8至尊版 2亿像素185Hz学生游戏手机 - 3631元",
+      "steps": "3631元",
+      "added_date": "2027-01-01",
+      "deadline": "2027-01-08",
+      "source_name": "什么值得买·精选好价",
+      "source_url": "https://www.smzdm.com/p/188746875/"
+    },
+    {
+      "id": "deal-aa6dbe875b",
+      "tier": "B",
+      "score": 43,
+      "score_reasons": [
+        "收益偏低/未明示+5",
+        "T2社区/多源印证(1源)+22"
+      ],
+      "trust_tier": "T2",
+      "verified_sources": [
+        "什么值得买·精选好价"
+      ],
+      "promo_warning": false,
+      "matched_tags": [],
+      "category": "电商补贴",
+      "title": "美的 钛钢蒸魔方 ZGC3023F2Ti 电蒸锅 18L 三层 - 203.43元（需用券）",
+      "benefit": "美的 钛钢蒸魔方 ZGC3023F2Ti 电蒸锅 18L 三层 - 203.43元（需用券）",
+      "steps": "203.43元（需用券）",
+      "added_date": "2027-01-01",
+      "deadline": "2027-01-08",
+      "source_name": "什么值得买·精选好价",
+      "source_url": "https://www.smzdm.com/p/188746835/"
+    },
+    {
+      "id": "deal-8cdac76dbb",
+      "tier": "B",
+      "score": 43,
+      "score_reasons": [
+        "收益偏低/未明示+5",
+        "T2社区/多源印证(1源)+22"
+      ],
+      "trust_tier": "T2",
+      "verified_sources": [
+        "什么值得买·精选好价"
+      ],
+      "promo_warning": false,
+      "matched_tags": [],
+      "category": "本地生活",
+      "title": "大疆 Osmo Pocket 4P 灵眸手持云台电影机 标准版本 - 3797.5元",
+      "benefit": "大疆 Osmo Pocket 4P 灵眸手持云台电影机 标准版本 - 3797.5元",
+      "steps": "3797.5元",
+      "added_date": "2027-01-01",
+      "deadline": "2027-01-08",
+      "source_name": "什么值得买·精选好价",
+      "source_url": "https://www.smzdm.com/p/188746789/"
+    },
+    {
+      "id": "deal-b9e02f7b43",
+      "tier": "B",
+      "score": 43,
+      "score_reasons": [
+        "收益偏低/未明示+5",
+        "T2社区/多源印证(1源)+22"
+      ],
+      "trust_tier": "T2",
+      "verified_sources": [
+        "什么值得买·精选好价"
+      ],
+      "promo_warning": false,
+      "matched_tags": [],
+      "category": "电商补贴",
+      "title": "美的 HGS3523D1 分体式分区控温电热鸳鸯锅 6L - 153.01元（需用券）",
+      "benefit": "美的 HGS3523D1 分体式分区控温电热鸳鸯锅 6L - 153.01元（需用券）",
+      "steps": "153.01元（需用券）",
+      "added_date": "2027-01-01",
+      "deadline": "2027-01-08",
+      "source_name": "什么值得买·精选好价",
+      "source_url": "https://www.smzdm.com/p/188746775/"
+    },
+    {
+      "id": "deal-40442293ec",
+      "tier": "B",
+      "score": 43,
+      "score_reasons": [
+        "收益偏低/未明示+5",
+        "T2社区/多源印证(1源)+22"
+      ],
+      "trust_tier": "T2",
+      "verified_sources": [
+        "什么值得买·精选好价"
+      ],
+      "promo_warning": false,
+      "matched_tags": [],
+      "category": "电商补贴",
+      "title": "顺峰宝宝 婴幼儿儿童保湿特润霜 225g - 169.1元（需用券）",
+      "benefit": "顺峰宝宝 婴幼儿儿童保湿特润霜 225g - 169.1元（需用券）",
+      "steps": "169.1元（需用券）",
+      "added_date": "2027-01-01",
+      "deadline": "2027-01-08",
+      "source_name": "什么值得买·精选好价",
+      "source_url": "https://www.smzdm.com/p/188746761/"
+    },
+    {
+      "id": "deal-898606516b",
+      "tier": "B",
+      "score": 43,
+      "score_reasons": [
+        "收益偏低/未明示+5",
+        "T2社区/多源印证(1源)+22"
+      ],
+      "trust_tier": "T2",
+      "verified_sources": [
+        "什么值得买·精选好价"
+      ],
+      "promo_warning": false,
+      "matched_tags": [],
+      "category": "电商补贴",
+      "title": "春禾秋牧 澳洲和牛M5原切雪花牛排 2斤/5-7片 - 98元（需买2件，需用券）",
+      "benefit": "春禾秋牧 澳洲和牛M5原切雪花牛排 2斤/5-7片 - 98元（需买2件，需用券）",
+      "steps": "98元（需买2件，需用券）",
+      "added_date": "2027-01-01",
+      "deadline": "2027-01-08",
+      "source_name": "什么值得买·精选好价",
+      "source_url": "https://www.smzdm.com/p/188746748/"
     }
   ]
 }
