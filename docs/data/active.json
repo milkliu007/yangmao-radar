@@ -1,6 +1,6 @@
 {
-  "updated_at": "2027-01-01 03:52 CST",
-  "count": 81,
+  "updated_at": "2027-01-01 16:22 CST",
+  "count": 88,
   "deals": [
     {
       "id": "deal-0343f66633",
@@ -1865,6 +1865,167 @@
       "deadline": "2027-01-08",
       "source_name": "什么值得买·精选好价",
       "source_url": "https://www.smzdm.com/p/188746748/"
+    },
+    {
+      "id": "deal-d993f894a8",
+      "tier": "B",
+      "score": 43,
+      "score_reasons": [
+        "收益偏低/未明示+5",
+        "T2社区/多源印证(1源)+22"
+      ],
+      "trust_tier": "T2",
+      "verified_sources": [
+        "什么值得买·精选好价"
+      ],
+      "promo_warning": false,
+      "matched_tags": [],
+      "category": "电商补贴",
+      "title": "1号会员店 4.0g乳蛋白鲜牛奶 1kg×2瓶 - 22.9元",
+      "benefit": "1号会员店 4.0g乳蛋白鲜牛奶 1kg×2瓶 - 22.9元",
+      "steps": "22.9元",
+      "added_date": "2027-01-01",
+      "deadline": "2027-01-08",
+      "source_name": "什么值得买·精选好价",
+      "source_url": "https://www.smzdm.com/p/188772373/"
+    },
+    {
+      "id": "deal-cb8b240c2d",
+      "tier": "B",
+      "score": 43,
+      "score_reasons": [
+        "收益偏低/未明示+5",
+        "T2社区/多源印证(1源)+22"
+      ],
+      "trust_tier": "T2",
+      "verified_sources": [
+        "什么值得买·精选好价"
+      ],
+      "promo_warning": false,
+      "matched_tags": [],
+      "category": "电商补贴",
+      "title": "可心柔 V9 保湿乳霜纸巾 3层 60抽 10包 - 13.17元（需买2件，需用券）",
+      "benefit": "可心柔 V9 保湿乳霜纸巾 3层 60抽 10包 - 13.17元（需买2件，需用券）",
+      "steps": "13.17元（需买2件，需用券）",
+      "added_date": "2027-01-01",
+      "deadline": "2027-01-08",
+      "source_name": "什么值得买·精选好价",
+      "source_url": "https://www.smzdm.com/p/188771969/"
+    },
+    {
+      "id": "deal-b23840467a",
+      "tier": "B",
+      "score": 43,
+      "score_reasons": [
+        "收益偏低/未明示+5",
+        "T2社区/多源印证(1源)+22"
+      ],
+      "trust_tier": "T2",
+      "verified_sources": [
+        "什么值得买·精选好价"
+      ],
+      "promo_warning": false,
+      "matched_tags": [],
+      "category": "电商补贴",
+      "title": "探路者 户外保暖轻便高帮加绒徒步运动鞋 TFAABN91922 - 158元",
+      "benefit": "探路者 户外保暖轻便高帮加绒徒步运动鞋 TFAABN91922 - 158元",
+      "steps": "158元",
+      "added_date": "2027-01-01",
+      "deadline": "2027-01-08",
+      "source_name": "什么值得买·精选好价",
+      "source_url": "https://www.smzdm.com/p/188772579/"
+    },
+    {
+      "id": "deal-698ee9df03",
+      "tier": "B",
+      "score": 43,
+      "score_reasons": [
+        "收益偏低/未明示+5",
+        "T2社区/多源印证(1源)+22"
+      ],
+      "trust_tier": "T2",
+      "verified_sources": [
+        "什么值得买·精选好价"
+      ],
+      "promo_warning": false,
+      "matched_tags": [],
+      "category": "电商补贴",
+      "title": "安井 24款火锅丸子 - 8.79元（需买10件，需用券）",
+      "benefit": "安井 24款火锅丸子 - 8.79元（需买10件，需用券）",
+      "steps": "8.79元（需买10件，需用券）",
+      "added_date": "2027-01-01",
+      "deadline": "2027-01-08",
+      "source_name": "什么值得买·精选好价",
+      "source_url": "https://www.smzdm.com/p/188772457/"
+    },
+    {
+      "id": "deal-a2ca01eddf",
+      "tier": "B",
+      "score": 43,
+      "score_reasons": [
+        "收益偏低/未明示+5",
+        "T2社区/多源印证(1源)+22"
+      ],
+      "trust_tier": "T2",
+      "verified_sources": [
+        "什么值得买·精选好价"
+      ],
+      "promo_warning": false,
+      "matched_tags": [],
+      "category": "电商补贴",
+      "title": "洁柔 新春系列 粉Face新年装 3层 100抽300张×48包 - 49.8元（需用券）",
+      "benefit": "洁柔 新春系列 粉Face新年装 3层 100抽300张×48包 - 49.8元（需用券）",
+      "steps": "49.8元（需用券）",
+      "added_date": "2027-01-01",
+      "deadline": "2027-01-08",
+      "source_name": "什么值得买·精选好价",
+      "source_url": "https://www.smzdm.com/p/188772843/"
+    },
+    {
+      "id": "deal-817c8bc8c7",
+      "tier": "B",
+      "score": 43,
+      "score_reasons": [
+        "收益偏低/未明示+5",
+        "T2社区/多源印证(1源)+22"
+      ],
+      "trust_tier": "T2",
+      "verified_sources": [
+        "什么值得买·精选好价"
+      ],
+      "promo_warning": false,
+      "matched_tags": [],
+      "category": "电商补贴",
+      "title": "探路者 男女暴雨级防水三合一套绒冲锋衣 赠挎包＋围巾 - 449元",
+      "benefit": "探路者 男女暴雨级防水三合一套绒冲锋衣 赠挎包＋围巾 - 449元",
+      "steps": "449元",
+      "added_date": "2027-01-01",
+      "deadline": "2027-01-08",
+      "source_name": "什么值得买·精选好价",
+      "source_url": "https://www.smzdm.com/p/188772335/"
+    },
+    {
+      "id": "deal-ae5c24b4e5",
+      "tier": "B",
+      "score": 43,
+      "score_reasons": [
+        "收益偏低/未明示+5",
+        "T2社区/多源印证(1源)+22"
+      ],
+      "trust_tier": "T2",
+      "verified_sources": [
+        "什么值得买·精选好价"
+      ],
+      "promo_warning": false,
+      "matched_tags": [],
+      "category": "电商补贴",
+      "title": "德芙 新年盲盒扣扣乐巧克力糖果 - 20.29元",
+      "benefit": "德芙 新年盲盒扣扣乐巧克力糖果 - 20.29元",
+      "steps": "20.29元",
+      "added_date": "2027-01-01",
+      "deadline": "2027-01-08",
+      "source_name": "什么值得买·精选好价",
+      "source_url": "https://www.smzdm.com/p/188772768/"
     }
   ]
 }
