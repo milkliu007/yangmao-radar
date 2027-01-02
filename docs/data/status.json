@@ -1,12 +1,12 @@
 {
-  "updated_at": "2027-01-02 03:53 CST",
+  "updated_at": "2027-01-02 15:45 CST",
   "sources": [
     {
       "id": "smzdm-youhui",
       "name": "什么值得买·精选好价",
-      "status": "error",
-      "message": "抓取失败(2/3): HTTP Error 503: Service Unavailable",
-      "count": 0
+      "status": "ok",
+      "message": "抓取成功（12 条原始）",
+      "count": 12
     },
     {
       "id": "smzdm-bank",
